@@ -1,0 +1,15 @@
+{
+  "nota": "Serie «Así funciona Laboralfy». Un vídeo al día a las 18:00. Marca 'hecho' con la fecha al usarlo. Solo funciones verificadas: portal de la empresa + panel de la asesoría, altas, bajas, anulaciones, consultas NAF/IDC/CSV ilimitadas, equivalencia de categorías por empresa, servicio 24/7/365, RGPD, Microsoft Azure. Nada de precios, integraciones, cifras ni verificación de permisos de trabajo.",
+  "temas": [
+    {"id": 1, "tema": "¿Qué es Laboralfy? (3 pasos: la empresa rellena, Laboralfy automatiza, la asesoría valida)", "hecho": "2026-12-05"},
+    {"id": 2, "tema": "Altas: viernes 21:45 te piden un alta para el lunes; la empresa la deja preparada en su portal con todos los datos; tú la revisas y la validas cuando quieras", "hecho": null},
+    {"id": 3, "tema": "Bajas y anulaciones: la empresa comunica la baja desde su portal y tú la validas; si algo sale mal, la anulación se gestiona desde el mismo sitio (sin afirmar plazos no verificados)", "hecho": null},
+    {"id": 4, "tema": "Consultas NAF, IDC y CSV ilimitadas: qué es cada uno explicado fácil (número de afiliación, informe de datos de cotización, código seguro de verificación) y que en Laboralfy no tienen límite", "hecho": null},
+    {"id": 5, "tema": "Equivalencia de categorías por empresa: la categoría que dice el cliente no es la del convenio; Laboralfy guarda la equivalencia de cada empresa para que cada alta salga con la correcta", "hecho": null},
+    {"id": 6, "tema": "Disponible 24/7/365: domingo 23:10 un cliente quiere dar de alta a alguien a las 7; la empresa lo deja preparado y tú lo validas", "hecho": null},
+    {"id": 7, "tema": "Seguridad: RGPD y Microsoft Azure explicados fácil; quién ve los datos y quién valida (siempre la asesoría)", "hecho": null},
+    {"id": 8, "tema": "Portal de la empresa y panel de la asesoría: qué ve y qué hace cada uno", "hecho": null},
+    {"id": 9, "tema": "Antes y después: el alta por WhatsApp (foto del DNI, falta el NAF, categoría mal) frente al alta en Laboralfy", "hecho": null},
+    {"id": 10, "tema": "Caso práctico: campaña de Navidad con muchas altas de golpe en hostelería y comercio", "hecho": null}
+  ]
+}
