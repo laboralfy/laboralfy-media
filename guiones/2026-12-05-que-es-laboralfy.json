@@ -1,0 +1,36 @@
+{
+  "tag": "ASÍ FUNCIONA",
+  "scenes": [
+    {"say": "¿Y si tus clientes te enviaran las altas ya preparadas?",
+     "hl": ["altas", "preparadas?"],
+     "title": ["¿Y si las *altas*", "te llegaran", "*ya preparadas?*"],
+     "visual": {"type": "chat", "items": ["Mañana empieza uno nuevo", "¿Te paso foto del DNI?", "El NAF no lo tengo…"], "strike": false}},
+    {"say": "Eso es Laboralfai.",
+     "hl": ["Laboralfy."],
+     "title": ["Eso es", "*Laboralfy*"],
+     "visual": {"type": "card", "kicker": "Software para asesorías laborales", "big": "1", "line1": "solo sitio", "line2": "para altas, bajas y consultas"}},
+    {"say": "La empresa introduce los datos del trabajador en su portal.",
+     "hl": ["empresa", "portal."],
+     "title": ["Paso 1", "La *empresa* rellena"],
+     "visual": {"type": "portal", "heading": "Nueva alta", "fields": ["Nombre y apellidos", "DNI / NIE", "Fecha de alta", "Categoría"], "button": "Enviar a la asesoría"}},
+    {"say": "Laboralfai automatiza el trámite.",
+     "hl": ["automatiza"],
+     "title": ["Paso 2", "Laboralfy *automatiza*"],
+     "visual": {"type": "flow", "items": [
+        {"icon": "empresa", "label": "Datos de la empresa", "sub": "llegan ordenados y completos"},
+        {"icon": "engranaje", "label": "Laboralfy", "sub": "prepara el trámite automáticamente"}]}},
+    {"say": "Y tu asesoría revisa y valida desde su panel.",
+     "hl": ["asesoría", "valida"],
+     "title": ["Paso 3", "Tu asesoría *valida*"],
+     "visual": {"type": "flow", "items": [
+        {"icon": "lupa", "label": "Revisas", "sub": "desde el panel de la asesoría"},
+        {"icon": "check", "label": "Validas", "sub": "nada sale sin tu visto bueno"}]}},
+    {"say": "Se acabaron los WhatsApps, las fotos borrosas y teclear dos veces lo mismo.",
+     "hl": ["WhatsApps,", "borrosas", "dos"],
+     "title": ["Se acabó"],
+     "visual": {"type": "checks", "color": "navy", "icon": "x", "items": ["Datos por WhatsApp", "Fotos borrosas del DNI", "Teclear dos veces lo mismo"]}},
+    {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+     "hl": ["control."],
+     "visual": {"type": "end"}}
+  ]
+}
