@@ -1,0 +1,114 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Por qué tu nómina de enero baja si tu sueldo no cambia?",
+   "hl": [
+    "baja"
+   ],
+   "title": [
+    "¿Tu nómina de enero",
+    "*baja* sin motivo?"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Nómina de enero 2027",
+    "big": "−",
+    "line1": "mismo bruto",
+    "line2": "menos neto"
+   }
+  },
+  {
+   "say": "Por el MEI, que financia las pensiones. En 2027 sube al uno por ciento.",
+   "caption": "Por el MEI, que financia las pensiones. En 2027 sube al 1 %.",
+   "hl": [
+    "MEI,",
+    "1"
+   ],
+   "title": [
+    "Es el *MEI*",
+    "sube al 1 %"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Cotización MEI",
+    "big": "1 %",
+    "line1": "en 2027",
+    "line2": "antes 0,9 %"
+   }
+  },
+  {
+   "say": "Tú pagas el cero coma diecisiete y tu empresa, el cero coma ochenta y tres.",
+   "caption": "Tú pagas el 0,17 % y tu empresa, el 0,83 %.",
+   "hl": [
+    "0,17",
+    "0,83"
+   ],
+   "title": [
+    "¿Quién lo *paga?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "usuarios",
+      "label": "Trabajador: 0,17 %",
+      "sub": "antes 0,15 %"
+     },
+     {
+      "icon": "empresa",
+      "label": "Empresa: 0,83 %",
+      "sub": "antes 0,75 %"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con una base de dos mil euros, son tres euros con cuarenta al mes.",
+   "caption": "Con una base de 2.000 €, son 3,40 € al mes.",
+   "hl": [
+    "3,40"
+   ],
+   "title": [
+    "Ejemplo",
+    "base de *2.000 €*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Lo que sale de tu nómina",
+    "big": "3,40 €",
+    "line1": "al mes",
+    "line2": "antes 3,00 €"
+   }
+  },
+  {
+   "say": "Revisa el nuevo tipo en las nóminas de enero.",
+   "hl": [
+    "enero."
+   ],
+   "title": [
+    "Para la *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "MEI trabajador 0,17 %",
+     "MEI empresa 0,83 %",
+     "Desde el 1/1/2027",
+     "Fuente: LGSS, DT 43.ª"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
