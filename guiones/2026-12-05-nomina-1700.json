@@ -1,0 +1,134 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "Cobras mil setecientos euros brutos. ¿Cuánto llega a tu cuenta?",
+   "caption": "Cobras 1.700 € brutos. ¿Cuánto llega a tu cuenta?",
+   "hl": [
+    "1.700",
+    "cuenta?"
+   ],
+   "title": [
+    "*1.700 €* brutos:",
+    "¿cuánto te llega?"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Ejemplo · nómina de 2026",
+    "big": "1.700 €",
+    "line1": "12 pagas",
+    "line2": "soltero, sin hijos"
+   }
+  },
+  {
+   "say": "La Seguridad Social te descuenta unos ciento diez euros.",
+   "caption": "La Seguridad Social te descuenta unos 110 €.",
+   "hl": [
+    "110"
+   ],
+   "title": [
+    "*Seguridad Social*",
+    "del trabajador"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "6,50 % de tu base",
+    "big": "−110 €",
+    "line1": "pensiones",
+    "line2": "paro, formación"
+   }
+  },
+  {
+   "say": "Y el IRPF, unos ciento sesenta, según tu situación.",
+   "caption": "Y el IRPF, unos 160 €, según tu situación.",
+   "hl": [
+    "IRPF,",
+    "160"
+   ],
+   "title": [
+    "Retención de *IRPF*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Aprox. 9 % (varía)",
+    "big": "−160 €",
+    "line1": "a cuenta",
+    "line2": "de tu renta"
+   }
+  },
+  {
+   "say": "Te llegan unos mil cuatrocientos treinta euros.",
+   "caption": "Te llegan unos 1.430 €.",
+   "hl": [
+    "1.430"
+   ],
+   "title": [
+    "Lo que *te llega*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Neto aproximado",
+    "big": "1.430 €",
+    "line1": "neto",
+    "line2": "al mes"
+   }
+  },
+  {
+   "say": "Pero a tu empresa le cuestas unos dos mil doscientos veinte.",
+   "caption": "Pero a tu empresa le cuestas unos 2.220 €.",
+   "hl": [
+    "empresa",
+    "2.220"
+   ],
+   "title": [
+    "Lo que *pagas*",
+    "a la empresa"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "usuarios",
+      "label": "Tu bruto: 1.700 €",
+      "sub": "lo que firmas en el contrato"
+     },
+     {
+      "icon": "empresa",
+      "label": "+ 521 € de cotización",
+      "sub": "30,65 % a cargo de la empresa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En total, casi ochocientos euros van al Estado.",
+   "caption": "En total, casi 800 € van al Estado.",
+   "hl": [
+    "800"
+   ],
+   "title": [
+    "Para el *Estado*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Cotización empresa: 521 €",
+     "Cotización tuya: 110 €",
+     "IRPF: unos 160 €",
+     "Fuente: Orden PJC/297/2026"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
