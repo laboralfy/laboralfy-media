@@ -1,0 +1,27 @@
+{
+  "tag": "ASÍ FUNCIONA",
+  "scenes": [
+    {"say": "Viernes por la noche. Te piden un alta para el lunes.",
+     "hl": ["alta", "lunes."],
+     "title": ["Viernes, *21:45*", "Un *alta* para el lunes"],
+     "visual": {"type": "chat", "items": ["¿Me das de alta a uno nuevo?", "Empieza el lunes a las 8", "Te paso los datos…"], "strike": false}},
+    {"say": "Con Laboralfai, la empresa la deja preparada en su portal.",
+     "caption": "Con Laboralfy, la empresa la deja preparada en su portal.",
+     "hl": ["empresa", "preparada"],
+     "title": ["La *empresa*", "la deja preparada"],
+     "visual": {"type": "portal", "heading": "Nueva alta", "fields": ["Nombre y apellidos", "DNI / NIE", "Fecha de alta", "Categoría"], "button": "Enviar a la asesoría"}},
+    {"say": "Con todos los datos. Nada de fotos ni mensajes sueltos.",
+     "hl": ["todos", "datos."],
+     "title": ["Con *todos* los datos"],
+     "visual": {"type": "checks", "color": "navy", "icon": "x", "items": ["Fotos del DNI", "Mensajes sueltos", "Datos que faltan"]}},
+    {"say": "Y tú la revisas y la validas cuando quieras.",
+     "hl": ["revisas", "validas"],
+     "title": ["Tú *validas*", "cuando quieras"],
+     "visual": {"type": "flow", "items": [
+        {"icon": "lupa", "label": "Revisas", "sub": "desde el panel de la asesoría"},
+        {"icon": "check", "label": "Validas", "sub": "nada sale sin tu visto bueno"}]}},
+    {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+     "hl": ["control."],
+     "visual": {"type": "end"}}
+  ]
+}
