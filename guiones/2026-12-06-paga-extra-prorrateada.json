@@ -1,0 +1,114 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿No te llega la extra de Navidad? Puede que ya la cobres.",
+   "hl": [
+    "Navidad?",
+    "cobres."
+   ],
+   "title": [
+    "¿Y mi *paga extra*",
+    "de Navidad?"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Paga extra de Navidad",
+    "big": "¿ ?",
+    "line1": "¿no llega?",
+    "line2": "quizá ya la cobras"
+   }
+  },
+  {
+   "say": "Si tu convenio lo permite, se reparte en tus doce nóminas.",
+   "caption": "Si tu convenio lo permite, se reparte en tus 12 nóminas.",
+   "hl": [
+    "convenio",
+    "12"
+   ],
+   "title": [
+    "Extra *prorrateada*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Paga extra",
+    "big": "÷ 12",
+    "line1": "un trocito",
+    "line2": "en cada nómina"
+   }
+  },
+  {
+   "say": "En la nómina sale como prorrata de pagas extra.",
+   "caption": "En la nómina sale como «P. P. extra».",
+   "hl": [
+    "«P.",
+    "P.",
+    "extra»."
+   ],
+   "title": [
+    "Míralo en tu *nómina*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Salario base",
+     "Complementos",
+     "P. P. extra ← aquí está"
+    ]
+   }
+  },
+  {
+   "say": "Lo dice el artículo treinta y uno del Estatuto de los Trabajadores.",
+   "caption": "Lo dice el artículo 31 del Estatuto de los Trabajadores.",
+   "hl": [
+    "31"
+   ],
+   "title": [
+    "Lo dice la *ley*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "Art. 31",
+    "line1": "ET",
+    "line2": "Estatuto de los Trabajadores"
+   }
+  },
+  {
+   "say": "Asesoría: estas dudas llegan ya. Revisa el convenio de cada cliente.",
+   "hl": [
+    "Asesoría:",
+    "convenio"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "chat",
+      "label": "«¿Y mi extra?»",
+      "sub": "consultas de diciembre"
+     },
+     {
+      "icon": "doc",
+      "label": "Revisa el convenio",
+      "sub": "¿pagas o prorrateo?"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
