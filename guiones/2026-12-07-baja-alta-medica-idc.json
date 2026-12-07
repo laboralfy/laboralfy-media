@@ -1,0 +1,104 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Tu trabajador sigue de baja médica o ya tiene el alta?",
+   "hl": [
+    "baja",
+    "alta?"
+   ],
+   "title": [
+    "¿Sigue de *baja*",
+    "o ya tiene el *alta?*"
+   ],
+   "visual": {
+    "type": "chat",
+    "items": [
+     "¿Sigue de baja el trabajador?",
+     "Te mando un email a la asesoría…",
+     "¿Me lo miras cuando puedas?"
+    ],
+    "strike": true
+   }
+  },
+  {
+   "say": "Con Laboralfai, la empresa lo consulta ella misma desde su portal.",
+   "caption": "Con Laboralfy, la empresa lo consulta ella misma desde su portal.",
+   "hl": [
+    "empresa",
+    "consulta"
+   ],
+   "title": [
+    "La *empresa*",
+    "lo consulta sola"
+   ],
+   "visual": {
+    "type": "portal",
+    "heading": "Consulta de IDC",
+    "fields": [
+     "Trabajador",
+     "DNI / NIE"
+    ],
+    "button": "Consultar IDC"
+   }
+  },
+  {
+   "say": "Con el IDC ve al momento si está de baja médica o de alta.",
+   "hl": [
+    "IDC",
+    "momento"
+   ],
+   "title": [
+    "Con el *IDC*",
+    "lo ve al momento"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "lupa",
+      "label": "Consulta el IDC",
+      "sub": "informe de datos de cotización"
+     },
+     {
+      "icon": "check",
+      "label": "Situación al momento",
+      "sub": "de baja médica o de alta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sin emails ni llamadas. Con Laboralfai, se agilizan las gestiones.",
+   "hl": [
+    "agilizan",
+    "gestiones."
+   ],
+   "title": [
+    "Las gestiones,",
+    "más *ágiles*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "Emails para preguntar",
+     "Llamadas a la asesoría",
+     "Esperar la respuesta"
+    ]
+   },
+   "caption": "Sin emails ni llamadas. Con Laboralfy, se agilizan las gestiones."
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control."
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
