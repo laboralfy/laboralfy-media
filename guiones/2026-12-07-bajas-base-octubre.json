@@ -1,0 +1,112 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Baja médica en diciembre? Ya no cuenta la nómina de noviembre.",
+   "hl": [
+    "diciembre?",
+    "noviembre."
+   ],
+   "title": [
+    "¿Baja en *diciembre?*",
+    "Cambia la *base*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "Base de noviembre"
+    ]
+   }
+  },
+  {
+   "say": "Ahora la base es la del mes anterior al previo a la baja.",
+   "hl": [
+    "anterior",
+    "previo"
+   ],
+   "title": [
+    "Nueva *regla*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Base de la baja",
+    "big": "2",
+    "line1": "meses antes",
+    "line2": "del mes de la baja"
+   }
+  },
+  {
+   "say": "Baja en diciembre, base de octubre.",
+   "hl": [
+    "octubre."
+   ],
+   "title": [
+    "*Ejemplo*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "calendario",
+      "label": "Baja en diciembre",
+      "sub": "desde el 1/12/2026"
+     },
+     {
+      "icon": "doc",
+      "label": "Base de octubre",
+      "sub": "no la de noviembre"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo fija el Real Decreto-ley treinta y uno de dos mil veintiséis, ya convalidado.",
+   "caption": "Lo fija el Real Decreto-ley 31/2026, ya convalidado.",
+   "hl": [
+    "31/2026,",
+    "convalidado."
+   ],
+   "title": [
+    "Lo dice la *ley*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "RDL 31",
+    "line1": "de 2026",
+    "line2": "art. 171.2 LGSS"
+   }
+  },
+  {
+   "say": "Asesoría: revisa las bajas en las nóminas de diciembre.",
+   "hl": [
+    "Asesoría:",
+    "bajas"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Revisa la base de cada baja",
+     "Nóminas de diciembre",
+     "Avisa a tus clientes"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
