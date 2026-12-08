@@ -1,0 +1,130 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Seguro que el NAF de tu nuevo trabajador es correcto?",
+   "hl": [
+    "NAF",
+    "correcto?"
+   ],
+   "title": [
+    "¿Su *NAF*",
+    "es *correcto?*"
+   ],
+   "visual": {
+    "type": "chat",
+    "items": [
+     "Te paso el NAF por WhatsApp",
+     "Creo que es este…",
+     "¿Lo das de alta ya?"
+    ],
+    "strike": true
+   }
+  },
+  {
+   "say": "El NAF es su número de afiliación a la Seguridad Social.",
+   "hl": [
+    "afiliación"
+   ],
+   "title": [
+    "NAF =",
+    "número de *afiliación*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "NAF",
+      "sub": "número de afiliación"
+     },
+     {
+      "icon": "usuarios",
+      "label": "Uno por trabajador",
+      "sub": "en la Seguridad Social"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un dígito mal copiado y toca corregir el alta.",
+   "hl": [
+    "dígito",
+    "corregir"
+   ],
+   "title": [
+    "Un *dígito* mal",
+    "y toca corregir"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "Número mal copiado",
+     "Alta que hay que corregir",
+     "Llamadas al cliente"
+    ]
+   }
+  },
+  {
+   "say": "Con Laboralfai, compruebas el NAF antes de dar el alta.",
+   "caption": "Con Laboralfy, compruebas el NAF antes de dar el alta.",
+   "hl": [
+    "compruebas",
+    "antes"
+   ],
+   "title": [
+    "Compruébalo",
+    "*antes* del alta"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "lupa",
+      "label": "Compruebas el NAF",
+      "sub": "desde Laboralfy"
+     },
+     {
+      "icon": "check",
+      "label": "Das el alta",
+      "sub": "con el dato correcto"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Menos errores. Con Laboralfai, se agilizan las gestiones.",
+   "caption": "Menos errores. Con Laboralfy, se agilizan las gestiones.",
+   "hl": [
+    "agilizan",
+    "gestiones."
+   ],
+   "title": [
+    "Las gestiones,",
+    "más *ágiles*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "NAF comprobado",
+     "Alta con el dato bueno",
+     "Gestiones más ágiles"
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control."
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
