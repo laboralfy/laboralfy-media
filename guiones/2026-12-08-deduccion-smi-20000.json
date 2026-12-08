@@ -1,0 +1,118 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Cobras veinte mil euros? En enero también te toca deducción.",
+   "caption": "¿Cobras 20.000 €? En enero también te toca deducción.",
+   "hl": [
+    "20.000",
+    "deducción."
+   ],
+   "title": [
+    "¿Cobras *20.000 €?*",
+    "También te *toca*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Deducción IRPF 2027",
+    "big": "634 €",
+    "line1": "al año",
+    "line2": "aprox."
+   }
+  },
+  {
+   "say": "Hasta dieciocho mil cuatro euros, unos mil treinta y cuatro al año.",
+   "caption": "Hasta 18.004 €, 1.033,58 € al año.",
+   "hl": [
+    "18.004",
+    "1.033,58"
+   ],
+   "title": [
+    "Sueldo del *SMI*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "Hasta 18.004 €",
+      "sub": "rendimientos del trabajo"
+     },
+     {
+      "icon": "check",
+      "label": "1.033,58 € al año",
+      "sub": "deducción completa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Por encima, baja. Con veinte mil, unos seiscientos treinta y cuatro.",
+   "caption": "Por encima, baja. Con 20.000 €, 634,38 €.",
+   "hl": [
+    "baja.",
+    "634,38"
+   ],
+   "title": [
+    "Luego va *bajando*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "−0,20 € por euro de más",
+     "20.000 € → 634,38 €",
+     "Más de 23.171,89 € → 0 €"
+    ]
+   }
+  },
+  {
+   "say": "Real Decreto-ley treinta y ocho de dos mil veintiséis, convalidado.",
+   "caption": "RDL 38/2026, convalidado.",
+   "hl": [
+    "38/2026,",
+    "convalidado."
+   ],
+   "title": [
+    "Lo dice el *BOE*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "RDL 38",
+    "line1": "de 2026",
+    "line2": "convalidado"
+   }
+  },
+  {
+   "say": "Asesoría: revisa las retenciones de enero.",
+   "hl": [
+    "Asesoría:",
+    "retenciones"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Retenciones de enero",
+     "Dudas por el neto",
+     "Otras rentas: máx. 6.500 €"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
