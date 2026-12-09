@@ -1,0 +1,119 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Lotería con los compañeros? Ojo con lo exento.",
+   "caption": "¿Lotería con los compañeros? Ojo con lo exento.",
+   "hl": [
+    "Lotería",
+    "exento."
+   ],
+   "title": [
+    "¿Lotería *a medias?*",
+    "Ojo con *Hacienda*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Lotería de Navidad",
+    "big": "40.000 €",
+    "line1": "exentos por décimo",
+    "line2": "a repartir"
+   }
+  },
+  {
+   "say": "Cada décimo: cuarenta mil euros exentos y un veinte por ciento del resto.",
+   "caption": "Cada décimo: 40.000 € exentos y un 20 % del resto.",
+   "hl": [
+    "40.000",
+    "20"
+   ],
+   "title": [
+    "*40.000 €* exentos",
+    "y *20 %* del resto"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "check",
+      "label": "Hasta 40.000 €",
+      "sub": "exento por décimo"
+     },
+     {
+      "icon": "doc",
+      "label": "Lo que exceda",
+      "sub": "retención del 20 %"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Décimo entre cuatro? Diez mil exentos para cada uno.",
+   "caption": "¿Décimo entre cuatro? 10.000 € exentos para cada uno.",
+   "hl": [
+    "cuatro?",
+    "10.000"
+   ],
+   "title": [
+    "Décimo de *4:*",
+    "*10.000 €* cada uno"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Se reparte según tu parte",
+     "4 al 25 % → 10.000 € cada uno",
+     "Desde 2.000 €: todos identificados"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Agencia Tributaria.",
+   "caption": "Fuente: Agencia Tributaria.",
+   "hl": [
+    "Tributaria."
+   ],
+   "title": [
+    "Lo dice la *AEAT*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · AEAT",
+    "big": "40.000 €",
+    "line1": "exentos por décimo",
+    "line2": "Sorteo: 22 de diciembre"
+   }
+  },
+  {
+   "say": "Asesoría: si tu cliente reparte lotería, que acredite quién gana y cuánto.",
+   "hl": [
+    "Asesoría:",
+    "acredite"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Lotería de empresa o de plantilla",
+     "Quién juega y con qué parte",
+     "Identidad de cada ganador"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
