@@ -1,0 +1,27 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {"say": "¿Has comprobado el permiso de trabajo de tu nuevo trabajador?",
+   "hl": ["permiso", "trabajo"],
+   "title": ["¿Su *permiso*", "de *trabajo?*"],
+   "visual": {"type": "chat", "items": ["Te mando foto del documento", "Empieza el lunes", "¿Lo das de alta ya?"], "strike": true}},
+  {"say": "Una foto por WhatsApp no te dice si está en regla.",
+   "hl": ["foto", "regla."],
+   "title": ["Una *foto*", "no basta"],
+   "visual": {"type": "checks", "color": "navy", "icon": "x", "items": ["Foto borrosa", "Dudas de última hora", "Llamadas al cliente"]}},
+  {"say": "Con Laboralfai, compruebas el permiso de trabajo antes de dar el alta.",
+   "caption": "Con Laboralfy, compruebas el permiso de trabajo antes de dar el alta.",
+   "hl": ["compruebas", "antes"],
+   "title": ["Compruébalo", "*antes* del alta"],
+   "visual": {"type": "flow", "items": [{"icon": "lupa", "label": "Compruebas el permiso", "sub": "desde Laboralfy"}, {"icon": "check", "label": "Das el alta", "sub": "con tranquilidad"}]}},
+  {"say": "Menos dudas. Con Laboralfai, se agilizan las gestiones.",
+   "caption": "Menos dudas. Con Laboralfy, se agilizan las gestiones.",
+   "hl": ["agilizan", "gestiones."],
+   "title": ["Las gestiones,", "más *ágiles*"],
+   "visual": {"type": "checks", "color": "green", "icon": "check", "items": ["Permiso comprobado", "Alta sin dudas", "Gestiones más ágiles"]}},
+  {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": ["control."],
+   "visual": {"type": "end"}}
+ ]
+}
