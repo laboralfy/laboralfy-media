@@ -1,0 +1,26 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {"say": "¿Un trabajador se va y te enteras tarde de la baja?",
+   "hl": ["tarde", "baja?"],
+   "title": ["¿Te enteras *tarde*", "de la *baja?*"],
+   "visual": {"type": "chat", "items": ["Se fue el viernes", "¿No te lo había dicho?", "Hay que darle de baja"], "strike": true}},
+  {"say": "Con Laboralfai, la empresa comunica la baja desde su portal.",
+   "caption": "Con Laboralfy, la empresa comunica la baja desde su portal.",
+   "hl": ["comunica", "portal."],
+   "title": ["La empresa", "comunica la *baja*"],
+   "visual": {"type": "portal", "heading": "Nueva baja", "fields": ["Trabajador", "Fecha de baja", "Motivo"], "button": "Enviar a la asesoría"}},
+  {"say": "Tú la revisas y la validas.",
+   "hl": ["revisas", "validas."],
+   "title": ["Tú la *validas*"],
+   "visual": {"type": "flow", "items": [{"icon": "empresa", "label": "La empresa comunica", "sub": "desde su portal"}, {"icon": "check", "label": "Tú revisas y validas", "sub": "desde tu panel"}]}},
+  {"say": "¿Algo ha salido mal? La anulación se gestiona desde el mismo sitio.",
+   "hl": ["anulación", "sitio."],
+   "title": ["¿Error? *Anulación*", "en el mismo sitio"],
+   "visual": {"type": "checks", "color": "green", "icon": "check", "items": ["Bajas desde el portal", "Anulaciones en el mismo sitio", "Gestiones más ágiles"]}},
+  {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": ["control."],
+   "visual": {"type": "end"}}
+ ]
+}
