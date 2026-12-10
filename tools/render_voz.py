@@ -145,7 +145,7 @@ def v_card(v):
     big = v.get("big", ""); bs = 150 if len(big) <= 3 else (110 if len(big) <= 5 else 80)
     bf = F(bs, "ExtraBold"); d.text((44, 80 + (150 - bs) // 2), big, font=bf, fill=WHITE)
     x = 44 + tl(big, bf) + 30
-    if x > w - 140: x = 48; y1 = 250
+    if x > w - 140 or (v.get("line1") and x + tl(v["line1"], F(40, "Bold")) > w - 24): x = 48; y1 = 236
     else: y1 = 150
     if v.get("line1"): d.text((x, y1), v["line1"], font=F(40, "Bold"), fill=WHITE)
     if v.get("line2"):
@@ -305,7 +305,7 @@ def main(gpath, mp3, outp, wpath=None):
         while i < n:
             j = min(n, i + 4)
             if n - j == 1: j = n
-            while j < n and tl(" ".join(words[i:j]), F(36, "Bold")) > W - 140: j -= 1
+            while j > i + 1 and tl(" ".join(words[i:j]), F(36, "Bold")) > W - 140: j -= 1
             end = wt[j] if j < n else p[-1][1] + 0.3
             chunks.append((wt[i], end, [(words[k], wt[k], words[k].strip(".,:;¿?¡!") in hl) for k in range(i, j)])); i = j
     els = []

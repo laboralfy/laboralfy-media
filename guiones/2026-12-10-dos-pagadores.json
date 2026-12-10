@@ -1,0 +1,117 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Dos pagadores? Quizá debas hacer la renta.",
+   "hl": [
+    "pagadores?",
+    "renta."
+   ],
+   "title": [
+    "¿Dos *pagadores?*",
+    "Ojo con la *renta*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Renta · más de un pagador",
+    "big": "15.876 €",
+    "line1": "límite para declarar",
+    "line2": "con uno solo: 22.000 €"
+   }
+  },
+  {
+   "say": "Con uno, el límite es de veintidós mil euros.",
+   "caption": "Con uno, el límite es de 22.000 €.",
+   "hl": [
+    "22.000"
+   ],
+   "title": [
+    "1 pagador:",
+    "*22.000 €*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Un pagador",
+      "sub": "límite 22.000 €"
+     },
+     {
+      "icon": "check",
+      "label": "Por debajo",
+      "sub": "no estás obligado"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con dos, baja a quince mil ochocientos setenta y seis, si el segundo pasa de mil quinientos.",
+   "caption": "Con dos, baja a 15.876 €, si el segundo pasa de 1.500 €.",
+   "hl": [
+    "15.876",
+    "1.500"
+   ],
+   "title": [
+    "2 pagadores:",
+    "*15.876 €*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "2.º y siguientes > 1.500 €",
+     "→ límite de 15.876 €",
+     "Si no pasan de 1.500 €: 22.000 €"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Agencia Tributaria, Renta dos mil veinticinco.",
+   "caption": "Fuente: Agencia Tributaria, Renta 2025.",
+   "hl": [
+    "Tributaria,"
+   ],
+   "title": [
+    "Lo dice la *AEAT*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · AEAT",
+    "big": "Renta 2025",
+    "line1": "Manual práctico",
+    "line2": "Obligación de declarar"
+   }
+  },
+  {
+   "say": "Asesoría: llegarán consultas de quien tuvo varios contratos.",
+   "hl": [
+    "Asesoría:",
+    "contratos."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Trabajadores con varios contratos",
+     "Cuántos pagadores y cuánto",
+     "Certificados de retenciones"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
