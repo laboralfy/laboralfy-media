@@ -1,0 +1,30 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {"say": "¿Sabes qué son el NAF, el IDC y el CSV?",
+   "hl": ["NAF,", "IDC", "CSV?"],
+   "title": ["*¿NAF,* *IDC*", "y *CSV?*"],
+   "visual": {"type": "checks", "color": "blue", "icon": "check", "items": ["NAF", "IDC", "CSV"]}},
+  {"say": "El NAF: el número de afiliación a la Seguridad Social.",
+   "hl": ["número", "afiliación"],
+   "title": ["*NAF*"],
+   "visual": {"type": "card", "kicker": "NAF", "big": "Nº", "line1": "Número de afiliación", "line2": "a la Seguridad Social"}},
+  {"say": "El IDC: el informe de datos para la cotización. Dice, por ejemplo, si está de baja.",
+   "hl": ["informe", "cotización.", "baja."],
+   "title": ["*IDC*"],
+   "visual": {"type": "card", "kicker": "IDC", "big": "Informe", "line1": "datos para la cotización", "line2": "Ej.: ¿está de baja?"}},
+  {"say": "El CSV: el código seguro de verificación de un documento.",
+   "hl": ["código", "verificación"],
+   "title": ["*CSV*"],
+   "visual": {"type": "card", "kicker": "CSV", "big": "Código", "line1": "seguro de verificación", "line2": "de un documento"}},
+  {"say": "Con Laboralfai, las tres consultas son ilimitadas.",
+   "caption": "Con Laboralfy, las tres consultas son ilimitadas.",
+   "hl": ["ilimitadas."],
+   "title": ["Consultas", "*ilimitadas*"],
+   "visual": {"type": "checks", "color": "green", "icon": "check", "items": ["Consultas NAF ilimitadas", "Consultas IDC ilimitadas", "Consultas CSV ilimitadas"]}},
+  {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": ["control."],
+   "visual": {"type": "end"}}
+ ]
+}
