@@ -1,0 +1,118 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Domicilias cuotas? En diciembre, dos días menos.",
+   "hl": [
+    "cuotas?",
+    "menos."
+   ],
+   "title": [
+    "¿Cuotas por",
+    "*cargo* en cuenta?"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Diciembre · cierre",
+    "big": "Día 20",
+    "line1": "cargo en cuenta",
+    "line2": "el resto de meses: día 22"
+   }
+  },
+  {
+   "say": "El cargo en cuenta cierra el día veintidós. En febrero y diciembre, el veinte.",
+   "caption": "El cargo en cuenta cierra el día 22. En febrero y diciembre, el 20.",
+   "hl": [
+    "22.",
+    "20."
+   ],
+   "title": [
+    "Día 22… salvo",
+    "en *diciembre*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "calendario",
+      "label": "Casi todos los meses",
+      "sub": "cierre: día 22"
+     },
+     {
+      "icon": "reloj",
+      "label": "Febrero y diciembre",
+      "sub": "cierre: día 20"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Después, solo pago electrónico, con ingreso hasta el treinta y uno.",
+   "caption": "Después, solo pago electrónico, con ingreso hasta el 31.",
+   "hl": [
+    "electrónico,",
+    "31."
+   ],
+   "title": [
+    "¿Se te *pasó?*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Confirmar: hasta el día 30",
+     "Pago electrónico",
+     "Ingreso: hasta el día 31"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Seguridad Social, guía de RED Directo.",
+   "hl": [
+    "Social,"
+   ],
+   "title": [
+    "Lo dice la",
+    "*Seguridad Social*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · seg-social.es",
+    "big": "RED Directo",
+    "line1": "Liquidación directa",
+    "line2": "Noviembre de 2026"
+   }
+  },
+  {
+   "say": "Asesoría: revisa quién domicilia y confirma antes del veinte.",
+   "caption": "Asesoría: revisa quién domicilia y confirma antes del 20.",
+   "hl": [
+    "Asesoría:",
+    "20."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Clientes con cargo en cuenta",
+     "Confirmar antes del día 20",
+     "Si no: pago electrónico"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
