@@ -1,0 +1,106 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿La categoría que te dice el cliente es la del convenio?",
+   "hl": [
+    "categoría",
+    "convenio?"
+   ],
+   "title": [
+    "¿Es la *categoría*",
+    "del *convenio?*"
+   ],
+   "visual": {
+    "type": "chat",
+    "strike": false,
+    "items": [
+     "Te mando un alta: mozo de almacén",
+     "¿Y en el convenio cómo se llama?"
+    ]
+   }
+  },
+  {
+   "say": "Muchas veces no. El cliente la llama a su manera y el convenio, de otra.",
+   "hl": [
+    "no.",
+    "otra."
+   ],
+   "title": [
+    "Muchas veces, *no*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "El cliente: «mozo de almacén»",
+     "El convenio: otro nombre",
+     "Riesgo: alta con categoría mal"
+    ]
+   }
+  },
+  {
+   "say": "En Laboralfai guardas la equivalencia de cada empresa.",
+   "caption": "En Laboralfy guardas la equivalencia de cada empresa.",
+   "hl": [
+    "equivalencia",
+    "empresa."
+   ],
+   "title": [
+    "Guarda la *equivalencia*",
+    "de cada empresa"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Categoría del cliente",
+      "sub": "como la llama la empresa"
+     },
+     {
+      "icon": "engranaje",
+      "label": "Equivalencia guardada",
+      "sub": "una por empresa"
+     },
+     {
+      "icon": "doc",
+      "label": "Categoría del convenio",
+      "sub": "la correcta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así, cada alta sale con la categoría correcta.",
+   "hl": [
+    "correcta."
+   ],
+   "title": [
+    "Cada alta,",
+    "con la *correcta*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "Equivalencia por empresa",
+     "Categoría correcta en cada alta",
+     "Tú validas"
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control."
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
