@@ -1,0 +1,105 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Contratos para Navidad? Máximo noventa días al año.",
+   "caption": "¿Contratos para Navidad? Máximo 90 días al año.",
+   "hl": [
+    "Navidad?",
+    "90"
+   ],
+   "title": [
+    "¿Contratos de",
+    "*Navidad?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Situaciones previsibles",
+    "big": "90 días",
+    "line1": "por año natural",
+    "line2": "y nunca seguidos"
+   }
+  },
+  {
+   "say": "Es el contrato por circunstancias de la producción previsibles, y sin días seguidos.",
+   "hl": [
+    "previsibles,",
+    "seguidos."
+   ],
+   "title": [
+    "El límite de los",
+    "*90 días*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "Por circunstancias",
+      "sub": "de la producción previsibles"
+     },
+     {
+      "icon": "calendario",
+      "label": "90 días en el año natural",
+      "sub": "no de manera continuada"
+     },
+     {
+      "icon": "empresa",
+      "label": "Sector agrario",
+      "sub": "y agroalimentario: hasta 120 días"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fuente: artículo quince del Estatuto de los Trabajadores, en el BOE.",
+   "caption": "Fuente: artículo 15 del Estatuto de los Trabajadores, en el BOE.",
+   "hl": [
+    "15",
+    "BOE."
+   ],
+   "title": [
+    "Lo dice el",
+    "*BOE*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "Art. 15.2 ET",
+    "line1": "Ley 1/2025",
+    "line2": "BOE del 2 de abril de 2025"
+   }
+  },
+  {
+   "say": "Asesoría: antes del treinta y uno, tus clientes deben dar la previsión anual a los representantes.",
+   "caption": "Asesoría: antes del 31, tus clientes deben dar la previsión anual a los representantes.",
+   "hl": [
+    "Asesoría:",
+    "31,",
+    "anual"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Cuenta los días ya usados",
+     "Evita días seguidos",
+     "Previsión anual: antes del 31/12"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
