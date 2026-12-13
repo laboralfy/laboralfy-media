@@ -1,0 +1,125 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Bajas en la Seguridad Social? Antes, tres días. Ahora, seis.",
+   "caption": "¿Bajas en la Seguridad Social? Antes, 3 días. Ahora, 6.",
+   "hl": [
+    "Bajas",
+    "6."
+   ],
+   "title": [
+    "¿Bajas y",
+    "*variaciones?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Nuevo plazo",
+    "big": "6 días",
+    "line1": "naturales",
+    "line2": "antes eran 3"
+   }
+  },
+  {
+   "say": "Desde agosto, bajas y variaciones se comunican en seis días naturales.",
+   "caption": "Desde agosto, bajas y variaciones se comunican en 6 días naturales.",
+   "hl": [
+    "agosto,",
+    "6",
+    "naturales."
+   ],
+   "title": [
+    "Cuenta desde el",
+    "*cese*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "calendario",
+      "label": "Día 0: cese o cambio",
+      "sub": "baja o variación de datos"
+     },
+     {
+      "icon": "reloj",
+      "label": "6 días naturales",
+      "sub": "fines de semana incluidos"
+     },
+     {
+      "icon": "check",
+      "label": "Comunicación a la TGSS",
+      "sub": "dentro de plazo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Las altas no cambian: antes de empezar a trabajar.",
+   "hl": [
+    "altas",
+    "antes"
+   ],
+   "title": [
+    "¿Y las *altas?*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Altas: antes de empezar",
+     "Bajas: 6 días naturales",
+     "Variaciones: 6 días naturales"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Real Decreto seiscientos cuarenta y tres de dos mil veintiséis.",
+   "caption": "Fuente: Real Decreto 643/2026 (BOE).",
+   "hl": [
+    "643/2026",
+    "(BOE)."
+   ],
+   "title": [
+    "Lo dice el",
+    "*BOE*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "643/2026",
+    "line1": "Real Decreto",
+    "line2": "BOE del 30/07/2026"
+   }
+  },
+  {
+   "say": "Asesoría: avisa a tus clientes del nuevo plazo.",
+   "hl": [
+    "Asesoría:",
+    "plazo."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Actualiza tus avisos de plazo",
+     "Cuenta días naturales",
+     "Recuérdalo a tus clientes"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
