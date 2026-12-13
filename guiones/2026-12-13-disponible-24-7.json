@@ -1,0 +1,95 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "Domingo, once y diez de la noche. Te piden un alta para mañana a las siete.",
+   "caption": "Domingo, once y diez de la noche. Te piden un alta para mañana a las siete.",
+   "hl": [
+    "Domingo",
+    "alta"
+   ],
+   "title": [
+    "Domingo, *23:10*",
+    "Alta para las 7"
+   ],
+   "visual": {
+    "type": "chat",
+    "strike": false,
+    "items": [
+     "Mañana entra uno a las 7",
+     "¿Me lo das de alta?"
+    ]
+   }
+  },
+  {
+   "say": "Laboralfai funciona las veinticuatro horas, todo el año.",
+   "caption": "Laboralfy funciona las 24 horas, todo el año.",
+   "hl": [
+    "24",
+    "año"
+   ],
+   "title": [
+    "Abierto *24/7*",
+    "los 365 días"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Disponible",
+    "big": "24/7",
+    "line1": "365 días al año",
+    "line2": "también domingos y festivos"
+   }
+  },
+  {
+   "say": "La empresa deja el alta preparada en su portal, con todos los datos.",
+   "hl": [
+    "preparada",
+    "datos"
+   ],
+   "title": [
+    "La empresa",
+    "la deja *preparada*"
+   ],
+   "visual": {
+    "type": "portal",
+    "fields": [
+     "Nombre",
+     "DNI/NIE",
+     "NAF",
+     "Fecha de alta"
+    ],
+    "button": "Enviar a la asesoría"
+   }
+  },
+  {
+   "say": "Tú la revisas y la validas desde tu panel. Sin llamadas a deshoras.",
+   "hl": [
+    "validas",
+    "deshoras"
+   ],
+   "title": [
+    "Tú la *validas*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "Datos completos en el portal",
+     "Validas desde tu panel",
+     "Sin llamadas a deshoras"
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
