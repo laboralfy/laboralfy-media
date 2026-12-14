@@ -1,0 +1,37 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Más de cuarenta y siete mil falsos autónomos regularizados en un año?",
+   "caption": "¿Más de 47.000 falsos autónomos regularizados en un año?",
+   "hl": ["47.000", "falsos", "autónomos"],
+   "title": ["Falsos", "*autónomos*"],
+   "visual": {"type": "card", "kicker": "Inspección de Trabajo", "big": "47.143", "line1": "regularizados", "line2": "en 2025"}
+  },
+  {
+   "say": "Pasó en dos mil veinticinco. Un año antes fueron poco más de siete mil.",
+   "caption": "Pasó en 2025. Un año antes fueron 7.234.",
+   "hl": ["2025.", "7.234."],
+   "title": ["Seis veces", "*más*"],
+   "visual": {"type": "checks", "color": "navy", "icon": "check", "items": ["2024: 7.234 regularizados", "2025: 47.143 regularizados", "Más de seis veces más"]}
+  },
+  {
+   "say": "Fuente: Informe Anual de la Inspección de Trabajo.",
+   "caption": "Fuente: Informe Anual 2025 de la Inspección de Trabajo.",
+   "hl": ["Informe", "Anual"],
+   "title": ["Dato *oficial*"],
+   "visual": {"type": "card", "kicker": "Fuente oficial · ITSS", "big": "2025", "line1": "Informe Anual", "line2": "publicado el 07/10/2026"}
+  },
+  {
+   "say": "Asesoría: revisa qué autónomos trabajan para tus clientes bajo su organización y dirección.",
+   "hl": ["Asesoría:", "organización", "dirección."],
+   "title": ["Para tu *asesoría*"],
+   "visual": {"type": "checks", "color": "blue", "icon": "check", "items": ["Revisa cada colaborador autónomo", "¿Trabaja bajo sus órdenes?", "Avisa al cliente a tiempo"]}
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": ["asesoría,"],
+   "visual": {"type": "end"}
+  }
+ ]
+}
