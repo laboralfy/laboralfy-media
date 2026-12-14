@@ -1,0 +1,29 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {"say": "¿Dónde acaban las fotos de DNI que te mandan por WhatsApp?",
+   "hl": ["DNI", "WhatsApp?"],
+   "title": ["¿Dónde acaban", "esos *DNI?*"],
+   "visual": {"type": "chat", "strike": true, "items": ["Te mando foto del DNI", "y la de la nómina"]}},
+  {"say": "Laboralfai cumple el RGPD, la norma europea de protección de datos.",
+   "caption": "Laboralfy cumple el RGPD, la norma europea de protección de datos.",
+   "hl": ["RGPD", "protección"],
+   "title": ["Cumple el *RGPD*"],
+   "visual": {"type": "card", "kicker": "Protección de datos", "big": "RGPD", "line1": "Norma europea", "line2": "Reglamento (UE) 2016/679"}},
+  {"say": "Y funciona en Microsoft Azure, la nube de Microsoft.",
+   "hl": ["Azure", "nube"],
+   "title": ["En la nube de", "*Microsoft Azure*"],
+   "visual": {"type": "flow", "items": [{"icon": "nube", "label": "Microsoft Azure", "sub": "la nube de Microsoft"}, {"icon": "candado", "label": "Cumple el RGPD", "sub": "protección de datos"}]}},
+  {"say": "La empresa mete los datos en su portal. Tú los ves en tu panel.",
+   "hl": ["portal", "panel"],
+   "title": ["Cada uno", "en *su sitio*"],
+   "visual": {"type": "flow", "items": [{"icon": "empresa", "label": "Empresa", "sub": "introduce los datos en su portal"}, {"icon": "usuarios", "label": "Asesoría", "sub": "los ve en su panel"}]}},
+  {"say": "Y quien valida, siempre, eres tú.",
+   "hl": ["valida", "tú"],
+   "title": ["Siempre *validas tú*"],
+   "visual": {"type": "checks", "color": "green", "icon": "check", "items": ["Datos en el portal, no en chats", "La asesoría valida"]}},
+  {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": ["control"], "visual": {"type": "end"}}
+ ]
+}
