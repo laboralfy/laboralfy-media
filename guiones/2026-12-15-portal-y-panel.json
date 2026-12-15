@@ -1,0 +1,122 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Qué ve tu cliente en Laboralfai? ¿Y qué ves tú?",
+   "caption": "¿Qué ve tu cliente en Laboralfy? ¿Y qué ves tú?",
+   "hl": [
+    "cliente",
+    "tú?"
+   ],
+   "title": [
+    "¿Qué ve tu cliente?",
+    "¿Y qué *ves tú?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Empresa",
+      "sub": "su portal"
+     },
+     {
+      "icon": "usuarios",
+      "label": "Asesoría",
+      "sub": "tu panel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La empresa tiene su portal: prepara altas y bajas con todos los datos.",
+   "hl": [
+    "portal",
+    "altas",
+    "bajas"
+   ],
+   "title": [
+    "La empresa:",
+    "*su portal*"
+   ],
+   "visual": {
+    "type": "portal",
+    "fields": [
+     "Nombre",
+     "DNI/NIE",
+     "Fecha de alta"
+    ],
+    "button": "Enviar a la asesoría"
+   }
+  },
+  {
+   "say": "Y consulta el IDC: si el trabajador sigue de baja médica.",
+   "hl": [
+    "IDC",
+    "baja"
+   ],
+   "title": [
+    "Consulta el *IDC*",
+    "sin escribirte"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Altas y bajas preparadas",
+     "IDC: ¿de baja o de alta?"
+    ]
+   }
+  },
+  {
+   "say": "Tú tienes tu panel: revisas cada trámite y lo validas.",
+   "hl": [
+    "panel",
+    "validas"
+   ],
+   "title": [
+    "La asesoría:",
+    "*tu panel*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "Revisas cada trámite",
+     "Validas tú"
+    ]
+   }
+  },
+  {
+   "say": "Sin emails ni llamadas: con Laboralfai se agilizan las gestiones.",
+   "caption": "Sin emails ni llamadas: con Laboralfy se agilizan las gestiones.",
+   "hl": [
+    "agilizan"
+   ],
+   "title": [
+    "Se *agilizan*",
+    "las gestiones"
+   ],
+   "visual": {
+    "type": "chat",
+    "strike": true,
+    "items": [
+     "¿Me mandas el IDC?",
+     "Te paso los datos por email"
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
