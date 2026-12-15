@@ -1,0 +1,127 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Termina un contrato? Entrega el certificado de empresa en diez días.",
+   "caption": "¿Termina un contrato? Entrega el certificado de empresa en 10 días.",
+   "hl": [
+    "certificado",
+    "10",
+    "días."
+   ],
+   "title": [
+    "¿Termina un",
+    "*contrato?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Certificado de empresa",
+    "big": "10 días",
+    "line1": "para entregarlo",
+    "line2": "al trabajador"
+   }
+  },
+  {
+   "say": "Se cuentan desde el día siguiente al cese.",
+   "hl": [
+    "siguiente",
+    "cese."
+   ],
+   "title": [
+    "Cuenta desde el",
+    "*cese*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "calendario",
+      "label": "Día 0: cese",
+      "sub": "fin del contrato"
+     },
+     {
+      "icon": "reloj",
+      "label": "10 días",
+      "sub": "desde el día siguiente"
+     },
+     {
+      "icon": "doc",
+      "label": "Certificado entregado",
+      "sub": "al trabajador"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y al SEPE se envía de forma electrónica, con Certifica dos.",
+   "caption": "Y al SEPE se envía de forma electrónica, con Certific@2.",
+   "hl": [
+    "SEPE",
+    "electrónica,"
+   ],
+   "title": [
+    "Al SEPE,",
+    "*online*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Envío electrónico al SEPE",
+     "Aplicación Certific@2",
+     "Nada de papel"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Orden TIN setecientos noventa de dos mil diez.",
+   "caption": "Fuente: Orden TIN/790/2010 (BOE).",
+   "hl": [
+    "TIN/790/2010",
+    "(BOE)."
+   ],
+   "title": [
+    "Lo dice el",
+    "*BOE*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "TIN/790",
+    "line1": "Orden de 2010",
+    "line2": "y RD 625/1985"
+   }
+  },
+  {
+   "say": "Asesoría: en enero acaban muchos contratos de Navidad. Prepara los certificados.",
+   "hl": [
+    "Asesoría:",
+    "enero",
+    "certificados."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Revisa los ceses de enero",
+     "Certificado: 10 días",
+     "Envío por Certific@2"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
