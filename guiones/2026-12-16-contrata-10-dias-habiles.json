@@ -1,0 +1,125 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Firmas un contrato? Tienes diez días hábiles para comunicarlo.",
+   "caption": "¿Firmas un contrato? Tienes 10 días hábiles para comunicarlo.",
+   "hl": [
+    "10",
+    "hábiles"
+   ],
+   "title": [
+    "¿Firmas un",
+    "*contrato?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Comunicar el contrato",
+    "big": "10",
+    "line1": "días hábiles",
+    "line2": "desde la firma"
+   }
+  },
+  {
+   "say": "Contratos y prórrogas, por escrito o no.",
+   "hl": [
+    "contratos",
+    "prórrogas,"
+   ],
+   "title": [
+    "Contratos y",
+    "*prórrogas*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Contratos nuevos",
+     "Prórrogas",
+     "Por escrito o no"
+    ]
+   }
+  },
+  {
+   "say": "Se comunica al Servicio Público de Empleo.",
+   "hl": [
+    "Servicio",
+    "Público",
+    "Empleo."
+   ],
+   "title": [
+    "¿A quién se",
+    "*comunica?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "Contrato firmado",
+      "sub": "día 0"
+     },
+     {
+      "icon": "reloj",
+      "label": "10 días hábiles",
+      "sub": "como máximo"
+     },
+     {
+      "icon": "nube",
+      "label": "Servicio de Empleo",
+      "sub": "Servicio Público · también online"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Real Decreto mil cuatrocientos veinticuatro de dos mil dos.",
+   "caption": "Fuente: Real Decreto 1424/2002, artículo 1.1 (BOE).",
+   "hl": [
+    "1424/2002,"
+   ],
+   "title": [
+    "Lo dice el",
+    "*BOE*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "RD 1424",
+    "line1": "de 2002",
+    "line2": "artículo 1.1"
+   }
+  },
+  {
+   "say": "Asesoría: pide los contratos el mismo día de la firma.",
+   "hl": [
+    "Asesoría:",
+    "mismo",
+    "día"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Contrato el día de la firma",
+     "Prórrogas, también",
+     "Plazo: 10 días hábiles"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
