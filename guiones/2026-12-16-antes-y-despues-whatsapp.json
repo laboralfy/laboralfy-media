@@ -1,0 +1,123 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Aún te piden las altas por WhatsApp?",
+   "hl": [
+    "WhatsApp?"
+   ],
+   "title": [
+    "¿Altas por",
+    "*WhatsApp?*"
+   ],
+   "visual": {
+    "type": "chat",
+    "items": [
+     "Te mando foto del DNI",
+     "Empieza mañana"
+    ]
+   }
+  },
+  {
+   "say": "Antes: una foto del DNI, falta el NAF y la categoría viene mal.",
+   "hl": [
+    "NAF",
+    "mal."
+   ],
+   "title": [
+    "*Antes*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "Foto del DNI",
+     "Falta el NAF",
+     "Categoría mal"
+    ]
+   }
+  },
+  {
+   "say": "Ahora: la empresa prepara el alta en su portal, completa.",
+   "hl": [
+    "portal,",
+    "completa."
+   ],
+   "title": [
+    "*Ahora*"
+   ],
+   "visual": {
+    "type": "portal",
+    "fields": [
+     "Nombre",
+     "DNI/NIE",
+     "Fecha de alta"
+    ],
+    "button": "Enviar a la asesoría"
+   }
+  },
+  {
+   "say": "Laboralfai comprueba el NAF y aplica la categoría equivalente de esa empresa.",
+   "caption": "Laboralfy comprueba el NAF y aplica la categoría equivalente de esa empresa.",
+   "hl": [
+    "NAF",
+    "categoría"
+   ],
+   "title": [
+    "Laboralfy",
+    "*comprueba*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "NAF comprobado",
+     "Categoría correcta"
+    ]
+   }
+  },
+  {
+   "say": "Tú revisas y validas. Con Laboralfai se agilizan las gestiones.",
+   "caption": "Tú revisas y validas. Con Laboralfy se agilizan las gestiones.",
+   "hl": [
+    "validas.",
+    "agilizan"
+   ],
+   "title": [
+    "Tú *validas*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Empresa",
+      "sub": "prepara el alta"
+     },
+     {
+      "icon": "engranaje",
+      "label": "Laboralfy",
+      "sub": "comprueba"
+     },
+     {
+      "icon": "check",
+      "label": "Asesoría",
+      "sub": "valida"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control."
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
