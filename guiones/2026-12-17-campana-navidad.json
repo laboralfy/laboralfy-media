@@ -1,0 +1,128 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Campaña de Navidad y muchas altas de golpe?",
+   "hl": [
+    "Navidad",
+    "golpe?"
+   ],
+   "title": [
+    "¿Altas de",
+    "*Navidad?*"
+   ],
+   "visual": {
+    "type": "chat",
+    "items": [
+     "Mañana entran más camareros",
+     "Y dependientes el viernes"
+    ]
+   }
+  },
+  {
+   "say": "Hostelería y comercio: cada cliente manda los datos a su manera.",
+   "hl": [
+    "Hostelería",
+    "comercio:"
+   ],
+   "title": [
+    "Hostelería y",
+    "*comercio*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "Datos por WhatsApp",
+     "Falta el NAF",
+     "Categoría mal"
+    ]
+   }
+  },
+  {
+   "say": "Con Laboralfai, cada empresa prepara sus altas en su portal.",
+   "caption": "Con Laboralfy, cada empresa prepara sus altas en su portal.",
+   "hl": [
+    "altas",
+    "portal."
+   ],
+   "title": [
+    "Cada empresa",
+    "en su *portal*"
+   ],
+   "visual": {
+    "type": "portal",
+    "fields": [
+     "Nombre",
+     "DNI/NIE",
+     "Fecha de alta"
+    ],
+    "button": "Enviar a la asesoría"
+   }
+  },
+  {
+   "say": "Laboralfai comprueba el NAF y el permiso de trabajo, y aplica la categoría.",
+   "caption": "Laboralfy comprueba el NAF y el permiso de trabajo, y aplica la categoría.",
+   "hl": [
+    "NAF",
+    "permiso",
+    "categoría"
+   ],
+   "title": [
+    "Laboralfy",
+    "*comprueba*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "NAF comprobado",
+     "Permiso de trabajo",
+     "Categoría correcta"
+    ]
+   }
+  },
+  {
+   "say": "Tú validas desde tu panel. Se agilizan las gestiones.",
+   "hl": [
+    "validas",
+    "agilizan"
+   ],
+   "title": [
+    "Tú *validas*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Empresas",
+      "sub": "preparan las altas"
+     },
+     {
+      "icon": "engranaje",
+      "label": "Laboralfy",
+      "sub": "comprueba"
+     },
+     {
+      "icon": "check",
+      "label": "Asesoría",
+      "sub": "valida"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "caption": "Ellos introducen los datos. Laboralfy automatiza. Tú mantienes el control.",
+   "hl": [
+    "control."
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
