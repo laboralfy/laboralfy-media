@@ -1,0 +1,32 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {"say": "¿Tu cliente autónomo cambia de régimen en dos mil veintisiete?",
+   "caption": "¿Tu cliente autónomo cambia de régimen en 2027?",
+   "hl": ["régimen", "2027?"],
+   "title": ["¿Cambia de", "*régimen?*"],
+   "visual": {"type": "card", "kicker": "Autónomos · IRPF e IVA", "big": "2027", "line1": "¿módulos o", "line2": "estimación directa?"}},
+  {"say": "Tiene hasta el treinta y uno de diciembre para renunciar, con el modelo cero treinta y seis.",
+   "caption": "Tiene hasta el 31 de diciembre para renunciar, con el modelo 036.",
+   "hl": ["31", "diciembre", "036."],
+   "title": ["Hasta el", "*31/12*"],
+   "visual": {"type": "checks", "color": "navy", "icon": "check", "items": ["Módulos (estimación objetiva)", "Estimación directa simplificada", "Modelo 036, para 2027"]}},
+  {"say": "Ojo: renunciar a módulos le ata tres años como mínimo.",
+   "caption": "Ojo: renunciar a módulos le ata 3 años como mínimo.",
+   "hl": ["3", "años"],
+   "title": ["Ojo: mínimo", "*3 años*"],
+   "visual": {"type": "card", "kicker": "Renuncia a módulos", "big": "3 años", "line1": "como mínimo", "line2": "luego se prorroga sola"}},
+  {"say": "Lo dice la Agencia Tributaria.",
+   "caption": "Fuente: Agencia Tributaria, Calendario del contribuyente 2026.",
+   "hl": ["Agencia", "Tributaria,"],
+   "title": ["Fuente", "*oficial*"],
+   "visual": {"type": "card", "kicker": "Fuente oficial · AEAT", "big": "AEAT", "line1": "Calendario del", "line2": "contribuyente 2026"}},
+  {"say": "Asesoría: revisa esta semana qué clientes cambian.",
+   "hl": ["Asesoría:", "esta", "semana"],
+   "title": ["Para tu *asesoría*"],
+   "visual": {"type": "checks", "color": "blue", "icon": "check", "items": ["Lista de clientes que cambian", "036 antes del 31/12", "Avisa del mínimo de 3 años"]}},
+  {"say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": ["asesoría,"],
+   "visual": {"type": "end"}}
+ ]
+}
