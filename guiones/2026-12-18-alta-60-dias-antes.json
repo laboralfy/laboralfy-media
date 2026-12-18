@@ -1,0 +1,112 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Tu cliente contrata a alguien para el dos de enero? El alta ya se puede pedir.",
+   "caption": "¿Tu cliente contrata a alguien para el 2 de enero? El alta ya se puede pedir.",
+   "hl": [
+    "2",
+    "enero?",
+    "ya"
+   ],
+   "title": [
+    "¿Alta para el",
+    "*2 de enero?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Altas en la Seguridad Social",
+    "big": "2/1",
+    "line1": "el alta se puede",
+    "line2": "pedir ya"
+   }
+  },
+  {
+   "say": "El alta se pide siempre antes de que empiece a trabajar.",
+   "hl": [
+    "antes"
+   ],
+   "title": [
+    "Siempre",
+    "*antes*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Alta antes del primer día",
+     "Nunca después de empezar",
+     "Por el Sistema RED"
+    ]
+   }
+  },
+  {
+   "say": "Y como máximo, con sesenta días de antelación.",
+   "caption": "Y como máximo, con 60 días de antelación.",
+   "hl": [
+    "60",
+    "días"
+   ],
+   "title": [
+    "Hasta",
+    "*60 días* antes"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Antelación máxima",
+    "big": "60 días",
+    "line1": "naturales",
+    "line2": "antes del inicio"
+   }
+  },
+  {
+   "say": "Lo dice el reglamento de afiliación de la Seguridad Social.",
+   "caption": "Fuente: RD 84/1996, art. 32.3.1º (BOE).",
+   "hl": [
+    "RD",
+    "84/1996,"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "RD 84/1996",
+    "line1": "art. 32.3.1º",
+    "line2": "Reglamento de afiliación"
+   }
+  },
+  {
+   "say": "Asesoría: pide ya las altas de enero, sin prisas en festivos.",
+   "hl": [
+    "Asesoría:",
+    "ya"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Pide las altas de enero ya",
+     "Revisa fechas de inicio",
+     "Sin prisas en festivos"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}

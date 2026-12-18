@@ -1,0 +1,342 @@
+[
+  {
+    "text": "¿Tu",
+    "start": 0,
+    "end": 0.174
+  },
+  {
+    "text": "cliente",
+    "start": 0.209,
+    "end": 0.522
+  },
+  {
+    "text": "contrata",
+    "start": 0.569,
+    "end": 0.964
+  },
+  {
+    "text": "a",
+    "start": 0.987,
+    "end": 1.01
+  },
+  {
+    "text": "alguien",
+    "start": 1.138,
+    "end": 1.416
+  },
+  {
+    "text": "para",
+    "start": 1.474,
+    "end": 1.625
+  },
+  {
+    "text": "el",
+    "start": 1.649,
+    "end": 1.707
+  },
+  {
+    "text": "dos",
+    "start": 1.776,
+    "end": 1.892
+  },
+  {
+    "text": "de",
+    "start": 1.939,
+    "end": 1.997
+  },
+  {
+    "text": "enero?",
+    "start": 2.02,
+    "end": 2.554
+  },
+  {
+    "text": "El",
+    "start": 2.995,
+    "end": 3.158
+  },
+  {
+    "text": "alta",
+    "start": 3.228,
+    "end": 3.587
+  },
+  {
+    "text": "ya",
+    "start": 3.738,
+    "end": 3.866
+  },
+  {
+    "text": "se",
+    "start": 3.901,
+    "end": 3.971
+  },
+  {
+    "text": "puede",
+    "start": 4.029,
+    "end": 4.214
+  },
+  {
+    "text": "pedir.",
+    "start": 4.261,
+    "end": 4.702
+  },
+  {
+    "text": "El",
+    "start": 5.306,
+    "end": 5.48
+  },
+  {
+    "text": "alta",
+    "start": 5.55,
+    "end": 5.863
+  },
+  {
+    "text": "se",
+    "start": 5.956,
+    "end": 6.084
+  },
+  {
+    "text": "pide",
+    "start": 6.13,
+    "end": 6.327
+  },
+  {
+    "text": "siempre",
+    "start": 6.385,
+    "end": 6.711
+  },
+  {
+    "text": "antes",
+    "start": 6.745,
+    "end": 7.001
+  },
+  {
+    "text": "de",
+    "start": 7.036,
+    "end": 7.082
+  },
+  {
+    "text": "que",
+    "start": 7.129,
+    "end": 7.198
+  },
+  {
+    "text": "empiece",
+    "start": 7.221,
+    "end": 7.546
+  },
+  {
+    "text": "a",
+    "start": 7.57,
+    "end": 7.593
+  },
+  {
+    "text": "trabajar.",
+    "start": 7.616,
+    "end": 8.243
+  },
+  {
+    "text": "Y",
+    "start": 8.754,
+    "end": 8.835
+  },
+  {
+    "text": "como",
+    "start": 8.916,
+    "end": 9.125
+  },
+  {
+    "text": "máximo,",
+    "start": 9.172,
+    "end": 9.752
+  },
+  {
+    "text": "con",
+    "start": 9.81,
+    "end": 9.95
+  },
+  {
+    "text": "sesenta",
+    "start": 9.996,
+    "end": 10.403
+  },
+  {
+    "text": "días",
+    "start": 10.449,
+    "end": 10.623
+  },
+  {
+    "text": "de",
+    "start": 10.67,
+    "end": 10.716
+  },
+  {
+    "text": "antelación.",
+    "start": 10.739,
+    "end": 11.494
+  },
+  {
+    "text": "Lo",
+    "start": 12.19,
+    "end": 12.318
+  },
+  {
+    "text": "dice",
+    "start": 12.353,
+    "end": 12.539
+  },
+  {
+    "text": "el",
+    "start": 12.562,
+    "end": 12.62
+  },
+  {
+    "text": "reglamento",
+    "start": 12.69,
+    "end": 13.131
+  },
+  {
+    "text": "de",
+    "start": 13.177,
+    "end": 13.224
+  },
+  {
+    "text": "afiliación",
+    "start": 13.247,
+    "end": 13.781
+  },
+  {
+    "text": "de",
+    "start": 13.816,
+    "end": 13.862
+  },
+  {
+    "text": "la",
+    "start": 13.897,
+    "end": 13.967
+  },
+  {
+    "text": "Seguridad",
+    "start": 14.013,
+    "end": 14.443
+  },
+  {
+    "text": "Social.",
+    "start": 14.466,
+    "end": 15.081
+  },
+  {
+    "text": "Asesoría:",
+    "start": 15.523,
+    "end": 16.347
+  },
+  {
+    "text": "pide",
+    "start": 16.498,
+    "end": 16.776
+  },
+  {
+    "text": "ya",
+    "start": 16.846,
+    "end": 16.927
+  },
+  {
+    "text": "las",
+    "start": 16.974,
+    "end": 17.09
+  },
+  {
+    "text": "altas",
+    "start": 17.16,
+    "end": 17.403
+  },
+  {
+    "text": "de",
+    "start": 17.45,
+    "end": 17.508
+  },
+  {
+    "text": "enero,",
+    "start": 17.531,
+    "end": 17.914
+  },
+  {
+    "text": "sin",
+    "start": 17.972,
+    "end": 18.135
+  },
+  {
+    "text": "prisas",
+    "start": 18.181,
+    "end": 18.425
+  },
+  {
+    "text": "en",
+    "start": 18.472,
+    "end": 18.53
+  },
+  {
+    "text": "festivos.",
+    "start": 18.576,
+    "end": 19.261
+  },
+  {
+    "text": "Si",
+    "start": 19.702,
+    "end": 19.841
+  },
+  {
+    "text": "eres",
+    "start": 19.865,
+    "end": 20.016
+  },
+  {
+    "text": "asesoría,",
+    "start": 20.062,
+    "end": 20.677
+  },
+  {
+    "text": "sigue",
+    "start": 20.735,
+    "end": 20.991
+  },
+  {
+    "text": "a",
+    "start": 21.037,
+    "end": 21.061
+  },
+  {
+    "text": "Laboralfai:",
+    "start": 21.107,
+    "end": 21.827
+  },
+  {
+    "text": "te",
+    "start": 22.001,
+    "end": 22.082
+  },
+  {
+    "text": "lo",
+    "start": 22.129,
+    "end": 22.198
+  },
+  {
+    "text": "contamos",
+    "start": 22.233,
+    "end": 22.605
+  },
+  {
+    "text": "antes",
+    "start": 22.698,
+    "end": 22.988
+  },
+  {
+    "text": "que",
+    "start": 23.034,
+    "end": 23.104
+  },
+  {
+    "text": "nadie.",
+    "start": 23.15,
+    "end": 23.777
+  }
+]
