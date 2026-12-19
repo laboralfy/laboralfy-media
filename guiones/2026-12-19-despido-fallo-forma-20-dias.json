@@ -1,0 +1,115 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Fallo de forma en un despido? Hay veinte días para rehacerlo.",
+   "caption": "¿Fallo de forma en un despido? Hay 20 días para rehacerlo.",
+   "hl": [
+    "forma",
+    "20",
+    "días"
+   ],
+   "title": [
+    "¿Fallo de *forma?*",
+    "20 días para rehacerlo"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Despido disciplinario",
+    "big": "20 días",
+    "line1": "para un nuevo despido",
+    "line2": "sin el fallo"
+   }
+  },
+  {
+   "say": "Se hace un nuevo despido sin el fallo. El plazo cuenta desde el día siguiente.",
+   "hl": [
+    "nuevo",
+    "despido",
+    "siguiente."
+   ],
+   "title": [
+    "Un *nuevo*",
+    "despido"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Cumple lo que faltó",
+     "20 días desde el siguiente",
+     "Efectos desde su fecha"
+    ]
+   }
+  },
+  {
+   "say": "Y se pagan esos días, con el trabajador en alta.",
+   "hl": [
+    "pagan",
+    "alta."
+   ],
+   "title": [
+    "Salarios y *alta*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Salarios de los días intermedios",
+     "Trabajador en alta",
+     "en la Seguridad Social"
+    ]
+   }
+  },
+  {
+   "say": "Artículo cincuenta y cinco del Estatuto.",
+   "caption": "Fuente: art. 55.2 del Estatuto de los Trabajadores (BOE).",
+   "hl": [
+    "art.",
+    "55.2"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "Art. 55.2",
+    "line1": "Estatuto de los",
+    "line2": "Trabajadores"
+   }
+  },
+  {
+   "say": "Asesoría: revisa cada carta y vigila el plazo.",
+   "hl": [
+    "Asesoría:",
+    "carta"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Revisa la carta antes",
+     "Apunta la fecha del despido",
+     "Vigila los 20 días"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
