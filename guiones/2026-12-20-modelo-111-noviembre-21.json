@@ -1,0 +1,32 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {"say": "¿Retenciones de noviembre? El modelo ciento once acaba este lunes, veintiuno.",
+   "caption": "¿Retenciones de noviembre? El modelo 111 acaba este lunes, 21.",
+   "hl": ["111", "lunes,", "21."],
+   "title": ["¿Modelo 111?", "Hasta el *21*"],
+   "visual": {"type": "card", "kicker": "Retenciones de noviembre", "big": "21 dic", "line1": "último día para", "line2": "presentar el 111"}},
+  {"say": "Es para grandes empresas, que lo presentan cada mes. El ciento quince, igual.",
+   "caption": "Es para grandes empresas, que lo presentan cada mes. El 115, igual.",
+   "hl": ["grandes", "empresas,", "115,"],
+   "title": ["Grandes *empresas*"],
+   "visual": {"type": "checks", "color": "navy", "icon": "check", "items": ["Presentan cada mes", "111: retenciones del trabajo", "115: alquileres, mismo plazo"]}},
+  {"say": "Ojo: la domiciliación ya cerró el dieciséis.",
+   "caption": "Ojo: la domiciliación ya cerró el 16.",
+   "hl": ["domiciliación", "16."],
+   "title": ["Domiciliar:", "*cerrado*"],
+   "visual": {"type": "checks", "color": "blue", "icon": "check", "items": ["Domiciliación: hasta el 16", "Presentación: hasta el 21"]}},
+  {"say": "Lo fija el calendario de la Agencia Tributaria.",
+   "caption": "Fuente: Calendario del contribuyente 2026 (Agencia Tributaria).",
+   "hl": ["Agencia", "Tributaria)."],
+   "title": ["Fuente", "*oficial*"],
+   "visual": {"type": "card", "kicker": "Fuente oficial · AEAT", "big": "21/12", "line1": "Calendario del", "line2": "contribuyente 2026"}},
+  {"say": "Asesoría: revisa hoy qué clientes lo tienen pendiente.",
+   "hl": ["Asesoría:", "pendiente."],
+   "title": ["Para tu *asesoría*"],
+   "visual": {"type": "checks", "color": "blue", "icon": "check", "items": ["Lista de clientes mensuales", "Nóminas de noviembre cerradas", "Presenta como tarde el lunes"]}},
+  {"say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": ["asesoría,"],
+   "visual": {"type": "end"}}
+ ]
+}
