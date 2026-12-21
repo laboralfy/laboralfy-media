@@ -1,0 +1,118 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Acta de la Inspección? El reloj ya corre.",
+   "hl": [
+    "Inspección",
+    "reloj"
+   ],
+   "title": [
+    "¿Acta de la",
+    "*Inspección?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "Acta de infracción",
+      "sub": "Inspección de Trabajo"
+     },
+     {
+      "icon": "reloj",
+      "label": "Empieza el plazo",
+      "sub": "desde el día siguiente"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hay quince días hábiles para alegar, desde el día siguiente a la notificación.",
+   "caption": "Hay 15 días hábiles para alegar, desde el día siguiente a la notificación.",
+   "hl": [
+    "15",
+    "hábiles"
+   ],
+   "title": [
+    "*15 días*",
+    "hábiles"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Plazo para alegar",
+    "big": "15",
+    "line1": "días hábiles",
+    "line2": "desde el día siguiente a la notificación"
+   }
+  },
+  {
+   "say": "Sin alegaciones, el acta puede considerarse propuesta de resolución.",
+   "hl": [
+    "Sin",
+    "alegaciones,",
+    "propuesta"
+   ],
+   "title": [
+    "Sin *alegaciones*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "x",
+    "items": [
+     "No presenta alegaciones",
+     "Puede ser propuesta de resolución"
+    ]
+   }
+  },
+  {
+   "say": "Lo fija el reglamento de sanciones laborales, en el BOE.",
+   "caption": "Fuente: art. 17.1 del Real Decreto 928/1998 (BOE).",
+   "hl": [
+    "17.1",
+    "928/1998"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "Art. 17.1",
+    "line1": "Real Decreto",
+    "line2": "928/1998"
+   }
+  },
+  {
+   "say": "Asesoría: anota la fecha y prepara las pruebas con tu cliente.",
+   "hl": [
+    "Asesoría:",
+    "pruebas"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Anota la fecha de notificación",
+     "Cuenta 15 días hábiles",
+     "Reúne las pruebas con el cliente"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
