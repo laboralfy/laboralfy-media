@@ -1,0 +1,118 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Cuarenta y siete mil euros sin seguro? Ojo, clientes de la construcción.",
+   "caption": "¿47.000 € sin seguro? Ojo, clientes de la construcción.",
+   "hl": [
+    "47.000",
+    "seguro?"
+   ],
+   "title": [
+    "*¿47.000* *€*",
+    "sin seguro?"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Construcción",
+    "big": "47.000 €",
+    "line1": "seguro del convenio",
+    "line2": "por trabajador"
+   }
+  },
+  {
+   "say": "Su convenio exige un seguro de accidentes por trabajador.",
+   "hl": [
+    "seguro",
+    "trabajador."
+   ],
+   "title": [
+    "Seguro",
+    "*obligatorio*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Empresa de construcción",
+      "sub": "convenio general"
+     },
+     {
+      "icon": "candado",
+      "label": "Póliza de accidentes",
+      "sub": "para cada trabajador"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Muerte o incapacidad absoluta por accidente laboral: cuarenta y siete mil euros.",
+   "caption": "Muerte o incapacidad permanente absoluta por accidente laboral: 47.000 €.",
+   "hl": [
+    "47.000"
+   ],
+   "title": [
+    "¿Cuánto *cubre?*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Muerte o incapacidad absoluta: 47.000 €",
+     "Incapacidad total: 28.000 €",
+     "Por accidente de trabajo o enfermedad profesional"
+    ]
+   }
+  },
+  {
+   "say": "Lo dice el artículo 69 del convenio.",
+   "caption": "Fuente: art. 69 del VII Convenio General de la Construcción (BOE 23/09/2023).",
+   "hl": [
+    "69",
+    "VII"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "Art. 69",
+    "line1": "VII Convenio",
+    "line2": "Construcción · BOE 23/09/2023"
+   }
+  },
+  {
+   "say": "Sin póliza, paga la empresa. Revisa la de cada cliente.",
+   "hl": [
+    "póliza,",
+    "empresa."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Pide la póliza a cada cliente",
+     "Comprueba que incluye a toda la plantilla",
+     "Sin póliza, paga la empresa"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
