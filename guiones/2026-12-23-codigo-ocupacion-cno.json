@@ -1,0 +1,118 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Has comunicado el código de ocupación de tu plantilla? Vence en enero.",
+   "hl": [
+    "ocupación",
+    "enero."
+   ],
+   "title": [
+    "¿Código de",
+    "*ocupación?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Seguridad Social",
+    "big": "Enero 2027",
+    "line1": "fin del plazo",
+    "line2": "código de ocupación (CNO)"
+   }
+  },
+  {
+   "say": "Cada empresa lo comunica a la Seguridad Social por trabajador en alta.",
+   "hl": [
+    "empresa",
+    "alta."
+   ],
+   "title": [
+    "¿Quién lo *comunica?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "Cada empresa",
+      "sub": "todos sus códigos de cuenta"
+     },
+     {
+      "icon": "usuarios",
+      "label": "Trabajadores en alta",
+      "sub": "código de ocupación (CNO)"
+     },
+     {
+      "icon": "check",
+      "label": "Seguridad Social",
+      "sub": "si aún no consta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Si no consta ya: seis meses desde el uno de agosto.",
+   "caption": "Si no consta ya: 6 meses desde el 1 de agosto.",
+   "hl": [
+    "6",
+    "agosto."
+   ],
+   "title": [
+    "¿Hasta *cuándo?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Plazo",
+    "big": "6 meses",
+    "line1": "desde el 1/8/2026",
+    "line2": "termina a finales de enero"
+   }
+  },
+  {
+   "say": "Lo dice el Real Decreto seiscientos cuarenta y tres.",
+   "caption": "Fuente: RD 643/2026, disposición adicional única (BOE 30/07/2026).",
+   "hl": [
+    "643/2026,"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · Real Decreto",
+    "big": "643/2026",
+    "line1": "disp. adicional única",
+    "line2": "BOE 30/07/2026"
+   }
+  },
+  {
+   "say": "Para tu asesoría: revisa la plantilla de cada cliente.",
+   "hl": [
+    "plantilla",
+    "cliente."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Lista los trabajadores en alta de cada cliente",
+     "Marca quién no tiene código de ocupación",
+     "Comunícalo antes de que acabe enero"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
