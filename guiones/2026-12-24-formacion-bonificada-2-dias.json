@@ -1,0 +1,111 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Formación bonificada en 2027? Si avisas tarde, pierdes la bonificación.",
+   "hl": [
+    "2027?",
+    "bonificación."
+   ],
+   "title": [
+    "¿Formación",
+    "*bonificada?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Formación programada 2027",
+    "big": "Avisa ya",
+    "line1": "o el grupo cuenta",
+    "line2": "como «no realizado»"
+   }
+  },
+  {
+   "say": "El inicio de cada grupo se comunica hasta dos días antes.",
+   "caption": "El inicio de cada grupo se comunica hasta 2 días antes.",
+   "hl": [
+    "inicio",
+    "2"
+   ],
+   "title": [
+    "Inicio del *grupo*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Plazo para comunicarlo",
+    "big": "2 días",
+    "line1": "antes del comienzo",
+    "line2": "de cada grupo"
+   }
+  },
+  {
+   "say": "Cambios de horario, fecha o localidad: con un día de antelación.",
+   "caption": "Cambios de horario, fecha o localidad: con 1 día de antelación.",
+   "hl": [
+    "horario,",
+    "fecha",
+    "localidad:"
+   ],
+   "title": [
+    "¿Hay *cambios?*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Horario",
+     "Fecha",
+     "Localidad",
+     "Aviso: 1 día antes"
+    ]
+   }
+  },
+  {
+   "say": "Lo dice el SEPE en el BOE del diez de diciembre.",
+   "caption": "Fuente: Resolución del SEPE de 25/11/2026 (BOE 10/12/2026).",
+   "hl": [
+    "SEPE"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "10/12/2026",
+    "line1": "Resolución del SEPE",
+    "line2": "de 25/11/2026 · BOE-A-2026-25973"
+   }
+  },
+  {
+   "say": "Para tu asesoría: revisa los cursos de cada cliente.",
+   "hl": [
+    "cursos",
+    "cliente."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Pide las fechas de cada curso",
+     "Comunica el inicio a tiempo",
+     "Guarda los justificantes"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
