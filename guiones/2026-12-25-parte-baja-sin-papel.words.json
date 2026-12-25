@@ -1,0 +1,422 @@
+[
+  {
+    "text": "¿Estás",
+    "type": "word",
+    "start": 0,
+    "end": 0.313
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.406
+  },
+  {
+    "text": "baja?",
+    "type": "word",
+    "start": 0.464,
+    "end": 0.975
+  },
+  {
+    "text": "Ya",
+    "type": "word",
+    "start": 1.579,
+    "end": 1.718
+  },
+  {
+    "text": "no",
+    "type": "word",
+    "start": 1.753,
+    "end": 1.823
+  },
+  {
+    "text": "tienes",
+    "type": "word",
+    "start": 1.858,
+    "end": 2.09
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 2.136,
+    "end": 2.218
+  },
+  {
+    "text": "llevar",
+    "type": "word",
+    "start": 2.241,
+    "end": 2.473
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 2.496,
+    "end": 2.543
+  },
+  {
+    "text": "parte",
+    "type": "word",
+    "start": 2.612,
+    "end": 2.844
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 2.868,
+    "end": 2.891
+  },
+  {
+    "text": "tu",
+    "type": "word",
+    "start": 2.926,
+    "end": 2.984
+  },
+  {
+    "text": "empresa.",
+    "type": "word",
+    "start": 3.019,
+    "end": 3.657
+  },
+  {
+    "text": "El",
+    "type": "word",
+    "start": 4.098,
+    "end": 4.226
+  },
+  {
+    "text": "servicio",
+    "type": "word",
+    "start": 4.272,
+    "end": 4.574
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 4.609,
+    "end": 4.667
+  },
+  {
+    "text": "salud",
+    "type": "word",
+    "start": 4.702,
+    "end": 5.062
+  },
+  {
+    "text": "o",
+    "type": "word",
+    "start": 5.178,
+    "end": 5.259
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 5.317,
+    "end": 5.387
+  },
+  {
+    "text": "mutua",
+    "type": "word",
+    "start": 5.445,
+    "end": 5.909
+  },
+  {
+    "text": "envía",
+    "type": "word",
+    "start": 6.084,
+    "end": 6.455
+  },
+  {
+    "text": "los",
+    "type": "word",
+    "start": 6.502,
+    "end": 6.629
+  },
+  {
+    "text": "datos",
+    "type": "word",
+    "start": 6.676,
+    "end": 7.07
+  },
+  {
+    "text": "al",
+    "type": "word",
+    "start": 7.198,
+    "end": 7.372
+  },
+  {
+    "text": "INSS.",
+    "type": "word",
+    "start": 7.488,
+    "end": 8.696
+  },
+  {
+    "text": "Tú",
+    "type": "word",
+    "start": 9.207,
+    "end": 9.497
+  },
+  {
+    "text": "solo",
+    "type": "word",
+    "start": 9.625,
+    "end": 9.868
+  },
+  {
+    "text": "recibes",
+    "type": "word",
+    "start": 9.927,
+    "end": 10.252
+  },
+  {
+    "text": "una",
+    "type": "word",
+    "start": 10.31,
+    "end": 10.426
+  },
+  {
+    "text": "copia.",
+    "type": "word",
+    "start": 10.484,
+    "end": 11.041
+  },
+  {
+    "text": "Lo",
+    "type": "word",
+    "start": 11.424,
+    "end": 11.529
+  },
+  {
+    "text": "dice",
+    "type": "word",
+    "start": 11.575,
+    "end": 11.761
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 11.807,
+    "end": 11.877
+  },
+  {
+    "text": "Seguridad",
+    "type": "word",
+    "start": 11.912,
+    "end": 12.307
+  },
+  {
+    "text": "Social:",
+    "type": "word",
+    "start": 12.33,
+    "end": 12.875
+  },
+  {
+    "text": "desde",
+    "type": "word",
+    "start": 13.119,
+    "end": 13.34
+  },
+  {
+    "text": "abril",
+    "type": "word",
+    "start": 13.386,
+    "end": 13.63
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 13.688,
+    "end": 13.746
+  },
+  {
+    "text": "2023.",
+    "type": "word",
+    "start": 13.781,
+    "end": 15.174
+  },
+  {
+    "text": "Para",
+    "type": "word",
+    "start": 15.557,
+    "end": 15.766
+  },
+  {
+    "text": "tu",
+    "type": "word",
+    "start": 15.801,
+    "end": 15.859
+  },
+  {
+    "text": "asesoría:",
+    "type": "word",
+    "start": 15.894,
+    "end": 16.533
+  },
+  {
+    "text": "revisa",
+    "type": "word",
+    "start": 16.707,
+    "end": 16.997
+  },
+  {
+    "text": "cada",
+    "type": "word",
+    "start": 17.055,
+    "end": 17.276
+  },
+  {
+    "text": "día",
+    "type": "word",
+    "start": 17.322,
+    "end": 17.461
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 17.485,
+    "end": 17.531
+  },
+  {
+    "text": "fichero",
+    "type": "word",
+    "start": 17.601,
+    "end": 18.112
+  },
+  {
+    "text": "INSS",
+    "type": "word",
+    "start": 18.355,
+    "end": 19.679
+  },
+  {
+    "text": "Empresas",
+    "type": "word",
+    "start": 19.83,
+    "end": 20.445
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 20.828,
+    "end": 20.91
+  },
+  {
+    "text": "envía",
+    "type": "word",
+    "start": 20.968,
+    "end": 21.188
+  },
+  {
+    "text": "los",
+    "type": "word",
+    "start": 21.223,
+    "end": 21.339
+  },
+  {
+    "text": "datos",
+    "type": "word",
+    "start": 21.374,
+    "end": 21.583
+  },
+  {
+    "text": "económicos",
+    "type": "word",
+    "start": 21.618,
+    "end": 22.152
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 22.245,
+    "end": 22.349
+  },
+  {
+    "text": "tres",
+    "type": "word",
+    "start": 22.407,
+    "end": 22.616
+  },
+  {
+    "text": "días",
+    "type": "word",
+    "start": 22.674,
+    "end": 22.872
+  },
+  {
+    "text": "hábiles.",
+    "type": "word",
+    "start": 22.941,
+    "end": 23.464
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 23.847,
+    "end": 23.986
+  },
+  {
+    "text": "eres",
+    "type": "word",
+    "start": 24.021,
+    "end": 24.184
+  },
+  {
+    "text": "asesoría,",
+    "type": "word",
+    "start": 24.242,
+    "end": 24.857
+  },
+  {
+    "text": "sigue",
+    "type": "word",
+    "start": 24.938,
+    "end": 25.217
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 25.263,
+    "end": 25.287
+  },
+  {
+    "text": "Laboralfai:",
+    "type": "word",
+    "start": 25.345,
+    "end": 26.099
+  },
+  {
+    "text": "te",
+    "type": "word",
+    "start": 26.424,
+    "end": 26.506
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 26.552,
+    "end": 26.622
+  },
+  {
+    "text": "contamos",
+    "type": "word",
+    "start": 26.656,
+    "end": 27.005
+  },
+  {
+    "text": "antes",
+    "type": "word",
+    "start": 27.051,
+    "end": 27.249
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 27.295,
+    "end": 27.365
+  },
+  {
+    "text": "nadie.",
+    "type": "word",
+    "start": 27.411,
+    "end": 28.05
+  }
+]

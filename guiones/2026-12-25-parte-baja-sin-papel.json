@@ -1,0 +1,103 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Estás de baja? Ya no tienes que llevar el parte a tu empresa.",
+   "hl": [
+    "baja?",
+    "parte"
+   ],
+   "title": [
+    "¿Estás de",
+    "*baja?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Parte de baja",
+    "big": "0 papeles",
+    "line1": "el trabajador ya no",
+    "line2": "lo entrega a la empresa"
+   }
+  },
+  {
+   "say": "El servicio de salud o la mutua envía los datos al INSS. Tú solo recibes una copia.",
+   "hl": [
+    "INSS.",
+    "copia."
+   ],
+   "title": [
+    "¿Quién lo *envía?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "Sanidad o mutua",
+      "sub": "emite el parte"
+     },
+     {
+      "icon": "nube",
+      "label": "INSS",
+      "sub": "recibe los datos"
+     },
+     {
+      "icon": "empresa",
+      "label": "Empresa",
+      "sub": "los consulta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo dice la Seguridad Social: desde abril de 2023.",
+   "caption": "Fuente: Seguridad Social · RD 1060/2022, desde el 1/04/2023.",
+   "hl": [
+    "Seguridad",
+    "Social:"
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · Seguridad Social",
+    "big": "1/04/2023",
+    "line1": "Real Decreto 1060/2022",
+    "line2": "gestión de los partes de IT"
+   }
+  },
+  {
+   "say": "Para tu asesoría: revisa cada día el fichero INSS Empresas y envía los datos económicos en tres días hábiles.",
+   "caption": "Para tu asesoría: revisa cada día el fichero INSS Empresas y envía los datos económicos en 3 días hábiles.",
+   "hl": [
+    "INSS",
+    "Empresas",
+    "3"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Fichero INSS Empresas: a diario",
+     "Datos económicos: 3 días hábiles",
+     "Sistema RED"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
