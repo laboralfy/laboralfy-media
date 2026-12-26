@@ -1,0 +1,91 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Cotización 2027? Puedes alegar al borrador hasta el 30 de diciembre.",
+   "hl": [
+    "2027?",
+    "30"
+   ],
+   "title": [
+    "¿Cotización",
+    "*2027?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Borrador de la orden",
+    "big": "30/12",
+    "line1": "último día para",
+    "line2": "enviar aportaciones"
+   }
+  },
+  {
+   "say": "Societarios y colaboradores ya no cotizarían sobre mil euros: su base mínima subiría a unos mil quinientos.",
+   "caption": "Societarios y colaboradores ya no cotizarían sobre 1.000 €: su base mínima subiría a unos 1.500 €.",
+   "hl": [
+    "1.000",
+    "1.500"
+   ],
+   "title": [
+    "¿Qué *cambia?*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Adiós a la base provisional de 1.000 €",
+     "Base mínima: 1.500,30 €/mes",
+     "Societarios y colaboradores"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Ministerio de Inclusión. Es un borrador, pendiente del BOE.",
+   "hl": [
+    "borrador,",
+    "BOE."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · Mº de Inclusión",
+    "big": "Borrador",
+    "line1": "publicado el 18/12/2026",
+    "line2": "pendiente de BOE"
+   }
+  },
+  {
+   "say": "Para tu asesoría: avisa a tus societarios antes de enero.",
+   "hl": [
+    "societarios",
+    "enero."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Avisa a tus societarios",
+     "Revisa las cuotas de enero",
+     "Atento al BOE"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
