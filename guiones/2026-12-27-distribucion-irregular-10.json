@@ -1,0 +1,93 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Sin pacto? La empresa puede mover el diez por ciento de tu jornada anual.",
+   "caption": "¿Sin pacto? La empresa puede mover el 10 por ciento de tu jornada anual.",
+   "hl": [
+    "10",
+    "jornada"
+   ],
+   "title": [
+    "El *10 %*",
+    "de la jornada"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Distribución irregular",
+    "big": "10 %",
+    "line1": "de la jornada anual",
+    "line2": "si no hay pacto"
+   }
+  },
+  {
+   "say": "Eso sí: respetando los descansos y avisando con cinco días.",
+   "caption": "Eso sí: respetando los descansos y avisando con 5 días.",
+   "hl": [
+    "descansos",
+    "5"
+   ],
+   "title": [
+    "Dos *condiciones*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "navy",
+    "icon": "check",
+    "items": [
+     "Descanso diario y semanal intacto",
+     "Preaviso mínimo: 5 días",
+     "Día y hora, por adelantado"
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Estatuto de los Trabajadores, artículo treinta y cuatro.",
+   "caption": "Fuente: Estatuto de los Trabajadores, artículo 34.",
+   "hl": [
+    "Estatuto",
+    "34."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE",
+    "big": "Art. 34.2",
+    "line1": "Estatuto de los",
+    "line2": "Trabajadores"
+   }
+  },
+  {
+   "say": "Para tu asesoría: revisa el convenio y deja el aviso por escrito.",
+   "hl": [
+    "convenio,",
+    "escrito."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Revisa el convenio",
+     "Puede exigir más preaviso",
+     "Aviso siempre por escrito"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
