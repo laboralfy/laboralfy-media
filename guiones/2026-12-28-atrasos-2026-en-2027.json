@@ -1,0 +1,122 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Atrasos de 2026 cobrados en 2027? Van a la renta de 2026.",
+   "hl": [
+    "2026",
+    "2027?"
+   ],
+   "title": [
+    "¿Atrasos de 2026",
+    "cobrados en *2027?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Atrasos del trabajo",
+    "big": "2026",
+    "line1": "se imputan al año",
+    "line2": "en que se debían"
+   }
+  },
+  {
+   "say": "Sin recargo ni intereses, si el retraso no es culpa del trabajador.",
+   "hl": [
+    "recargo",
+    "intereses,"
+   ],
+   "title": [
+    "Sin *recargo*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "green",
+    "icon": "check",
+    "items": [
+     "Sin recargo",
+     "Sin intereses de demora",
+     "Sin sanción"
+    ]
+   }
+  },
+  {
+   "say": "¿Renta ya presentada? Rectificativa hasta el final de la siguiente campaña.",
+   "hl": [
+    "Rectificativa",
+    "campaña."
+   ],
+   "title": [
+    "¿Renta ya",
+    "*presentada?*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "doc",
+      "label": "Cobras el atraso",
+      "sub": "en 2027"
+     },
+     {
+      "icon": "engranaje",
+      "label": "Rectificativa de 2026",
+      "sub": "sin recargo"
+     },
+     {
+      "icon": "calendario",
+      "label": "Plazo",
+      "sub": "fin de la siguiente campaña"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Ley del IRPF, artículo catorce.",
+   "caption": "Fuente: Ley del IRPF, artículo 14.",
+   "hl": [
+    "IRPF,",
+    "14."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE y AEAT",
+    "big": "Art. 14.2.b",
+    "line1": "Ley 35/2006",
+    "line2": "del IRPF"
+   }
+  },
+  {
+   "say": "Para tu asesoría: marca bien los atrasos de convenio en enero.",
+   "hl": [
+    "atrasos",
+    "enero."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Llegan las revisiones de convenio",
+     "Separa los atrasos de 2026",
+     "Avisa a tus clientes"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
