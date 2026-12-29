@@ -1,0 +1,368 @@
+[
+  {
+    "text": "¿Seguros",
+    "type": "word",
+    "start": 0,
+    "end": 0.476
+  },
+  {
+    "text": "sociales",
+    "type": "word",
+    "start": 0.499,
+    "end": 1.033
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.138
+  },
+  {
+    "text": "noviembre",
+    "type": "word",
+    "start": 1.184,
+    "end": 1.614
+  },
+  {
+    "text": "sin",
+    "type": "word",
+    "start": 1.672,
+    "end": 1.823
+  },
+  {
+    "text": "confirmar?",
+    "type": "word",
+    "start": 1.858,
+    "end": 2.589
+  },
+  {
+    "text": "Mañana",
+    "type": "word",
+    "start": 2.914,
+    "end": 3.239
+  },
+  {
+    "text": "es",
+    "type": "word",
+    "start": 3.262,
+    "end": 3.332
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 3.39,
+    "end": 3.448
+  },
+  {
+    "text": "último",
+    "type": "word",
+    "start": 3.506,
+    "end": 3.773
+  },
+  {
+    "text": "día.",
+    "type": "word",
+    "start": 3.82,
+    "end": 4.18
+  },
+  {
+    "text": "Hasta",
+    "type": "word",
+    "start": 4.563,
+    "end": 4.841
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 4.865,
+    "end": 4.923
+  },
+  {
+    "text": "día",
+    "type": "word",
+    "start": 4.981,
+    "end": 5.108
+  },
+  {
+    "text": "treinta,",
+    "type": "word",
+    "start": 5.155,
+    "end": 5.747
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 5.956,
+    "end": 6.026
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 6.107,
+    "end": 6.235
+  },
+  {
+    "text": "veintitrés",
+    "type": "word",
+    "start": 6.281,
+    "end": 6.734
+  },
+  {
+    "text": "cincuenta",
+    "type": "word",
+    "start": 6.757,
+    "end": 7.152
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 7.187,
+    "end": 7.21
+  },
+  {
+    "text": "nueve.",
+    "type": "word",
+    "start": 7.245,
+    "end": 7.674
+  },
+  {
+    "text": "El",
+    "type": "word",
+    "start": 8.115,
+    "end": 8.266
+  },
+  {
+    "text": "cargo",
+    "type": "word",
+    "start": 8.324,
+    "end": 8.545
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 8.58,
+    "end": 8.626
+  },
+  {
+    "text": "cuenta",
+    "type": "word",
+    "start": 8.684,
+    "end": 9.137
+  },
+  {
+    "text": "ya",
+    "type": "word",
+    "start": 9.311,
+    "end": 9.462
+  },
+  {
+    "text": "cerró:",
+    "type": "word",
+    "start": 9.497,
+    "end": 10.066
+  },
+  {
+    "text": "solo",
+    "type": "word",
+    "start": 10.31,
+    "end": 10.542
+  },
+  {
+    "text": "pago",
+    "type": "word",
+    "start": 10.6,
+    "end": 10.786
+  },
+  {
+    "text": "electrónico,",
+    "type": "word",
+    "start": 10.809,
+    "end": 11.54
+  },
+  {
+    "text": "hasta",
+    "type": "word",
+    "start": 11.587,
+    "end": 11.807
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 11.831,
+    "end": 11.877
+  },
+  {
+    "text": "treinta",
+    "type": "word",
+    "start": 11.923,
+    "end": 12.202
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 12.272,
+    "end": 12.295
+  },
+  {
+    "text": "uno.",
+    "type": "word",
+    "start": 12.353,
+    "end": 12.748
+  },
+  {
+    "text": "Fuente:",
+    "type": "word",
+    "start": 13.189,
+    "end": 13.839
+  },
+  {
+    "text": "Seguridad",
+    "type": "word",
+    "start": 14.013,
+    "end": 14.5
+  },
+  {
+    "text": "Social,",
+    "type": "word",
+    "start": 14.524,
+    "end": 15.058
+  },
+  {
+    "text": "guía",
+    "type": "word",
+    "start": 15.232,
+    "end": 15.487
+  },
+  {
+    "text": "RED",
+    "type": "word",
+    "start": 15.557,
+    "end": 15.719
+  },
+  {
+    "text": "Directo.",
+    "type": "word",
+    "start": 15.754,
+    "end": 16.358
+  },
+  {
+    "text": "Asesoría:",
+    "type": "word",
+    "start": 16.741,
+    "end": 17.438
+  },
+  {
+    "text": "revisa",
+    "type": "word",
+    "start": 17.589,
+    "end": 17.949
+  },
+  {
+    "text": "hoy",
+    "type": "word",
+    "start": 17.995,
+    "end": 18.169
+  },
+  {
+    "text": "qué",
+    "type": "word",
+    "start": 18.25,
+    "end": 18.343
+  },
+  {
+    "text": "liquidaciones",
+    "type": "word",
+    "start": 18.378,
+    "end": 19.017
+  },
+  {
+    "text": "siguen",
+    "type": "word",
+    "start": 19.063,
+    "end": 19.307
+  },
+  {
+    "text": "sin",
+    "type": "word",
+    "start": 19.365,
+    "end": 19.504
+  },
+  {
+    "text": "confirmar.",
+    "type": "word",
+    "start": 19.551,
+    "end": 20.213
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 20.596,
+    "end": 20.758
+  },
+  {
+    "text": "eres",
+    "type": "word",
+    "start": 20.793,
+    "end": 20.956
+  },
+  {
+    "text": "asesoría,",
+    "type": "word",
+    "start": 20.99,
+    "end": 21.629
+  },
+  {
+    "text": "sigue",
+    "type": "word",
+    "start": 21.745,
+    "end": 22.07
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 22.105,
+    "end": 22.128
+  },
+  {
+    "text": "Laboralfai:",
+    "type": "word",
+    "start": 22.175,
+    "end": 22.848
+  },
+  {
+    "text": "te",
+    "type": "word",
+    "start": 22.929,
+    "end": 23.011
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 23.057,
+    "end": 23.127
+  },
+  {
+    "text": "contamos",
+    "type": "word",
+    "start": 23.161,
+    "end": 23.498
+  },
+  {
+    "text": "antes",
+    "type": "word",
+    "start": 23.556,
+    "end": 23.754
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 23.812,
+    "end": 23.881
+  },
+  {
+    "text": "nadie.",
+    "type": "word",
+    "start": 23.928,
+    "end": 24.52
+  }
+]

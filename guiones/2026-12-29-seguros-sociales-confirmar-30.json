@@ -1,0 +1,123 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Seguros sociales de noviembre sin confirmar? Mañana es el último día.",
+   "hl": [
+    "noviembre",
+    "confirmar?"
+   ],
+   "title": [
+    "¿Noviembre",
+    "sin *confirmar?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Seguros sociales de noviembre",
+    "big": "30/12",
+    "line1": "último día para",
+    "line2": "confirmar la liquidación"
+   }
+  },
+  {
+   "say": "Hasta el día treinta, a las veintitrés cincuenta y nueve.",
+   "caption": "Hasta el día 30, a las 23:59.",
+   "hl": [
+    "30,",
+    "23:59."
+   ],
+   "title": [
+    "Hasta las *23:59*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "calendario",
+      "label": "Miércoles 30",
+      "sub": "confirmar hasta las 23:59"
+     },
+     {
+      "icon": "reloj",
+      "label": "Jueves 31",
+      "sub": "ingreso hasta las 23:59"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El cargo en cuenta ya cerró: solo pago electrónico, hasta el treinta y uno.",
+   "caption": "El cargo en cuenta ya cerró: solo pago electrónico, hasta el 31.",
+   "hl": [
+    "electrónico,",
+    "31."
+   ],
+   "title": [
+    "Solo pago",
+    "*electrónico*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "x",
+      "label": "Cargo en cuenta",
+      "sub": "cerrado el día 20"
+     },
+     {
+      "icon": "check",
+      "label": "Pago electrónico",
+      "sub": "hasta el jueves 31"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Seguridad Social, guía RED Directo.",
+   "hl": [
+    "RED",
+    "Directo."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · Seguridad Social",
+    "big": "RED Directo",
+    "line1": "Guía de cotización",
+    "line2": "versión de noviembre de 2026"
+   }
+  },
+  {
+   "say": "Asesoría: revisa hoy qué liquidaciones siguen sin confirmar.",
+   "hl": [
+    "Asesoría:",
+    "confirmar."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Repasa las liquidaciones pendientes",
+     "Confirma hasta el día 30",
+     "Paga por vía electrónica"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
