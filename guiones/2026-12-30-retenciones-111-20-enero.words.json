@@ -1,0 +1,368 @@
+[
+  {
+    "text": "¿Retenciones",
+    "type": "word",
+    "start": 0,
+    "end": 0.604
+  },
+  {
+    "text": "del",
+    "type": "word",
+    "start": 0.639,
+    "end": 0.731
+  },
+  {
+    "text": "cuarto",
+    "type": "word",
+    "start": 0.789,
+    "end": 1.033
+  },
+  {
+    "text": "trimestre?",
+    "type": "word",
+    "start": 1.068,
+    "end": 1.834
+  },
+  {
+    "text": "El",
+    "type": "word",
+    "start": 2.276,
+    "end": 2.45
+  },
+  {
+    "text": "ciento",
+    "type": "word",
+    "start": 2.508,
+    "end": 2.81
+  },
+  {
+    "text": "once",
+    "type": "word",
+    "start": 2.868,
+    "end": 3.1
+  },
+  {
+    "text": "vence",
+    "type": "word",
+    "start": 3.193,
+    "end": 3.437
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 3.46,
+    "end": 3.518
+  },
+  {
+    "text": "veinte",
+    "type": "word",
+    "start": 3.587,
+    "end": 3.831
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 3.878,
+    "end": 3.947
+  },
+  {
+    "text": "enero.",
+    "type": "word",
+    "start": 3.971,
+    "end": 4.481
+  },
+  {
+    "text": "El",
+    "type": "word",
+    "start": 4.76,
+    "end": 4.934
+  },
+  {
+    "text": "ciento",
+    "type": "word",
+    "start": 4.992,
+    "end": 5.271
+  },
+  {
+    "text": "quince,",
+    "type": "word",
+    "start": 5.329,
+    "end": 5.863
+  },
+  {
+    "text": "igual.",
+    "type": "word",
+    "start": 5.956,
+    "end": 6.525
+  },
+  {
+    "text": "Domiciliados,",
+    "type": "word",
+    "start": 7.036,
+    "end": 8.011
+  },
+  {
+    "text": "hasta",
+    "type": "word",
+    "start": 8.092,
+    "end": 8.359
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 8.382,
+    "end": 8.429
+  },
+  {
+    "text": "quince.",
+    "type": "word",
+    "start": 8.499,
+    "end": 9.114
+  },
+  {
+    "text": "El",
+    "type": "word",
+    "start": 9.555,
+    "end": 9.694
+  },
+  {
+    "text": "resumen",
+    "type": "word",
+    "start": 9.741,
+    "end": 10.077
+  },
+  {
+    "text": "ciento",
+    "type": "word",
+    "start": 10.124,
+    "end": 10.379
+  },
+  {
+    "text": "noventa,",
+    "type": "word",
+    "start": 10.414,
+    "end": 11.064
+  },
+  {
+    "text": "hasta",
+    "type": "word",
+    "start": 11.111,
+    "end": 11.389
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 11.413,
+    "end": 11.459
+  },
+  {
+    "text": "uno",
+    "type": "word",
+    "start": 11.54,
+    "end": 11.656
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 11.703,
+    "end": 11.749
+  },
+  {
+    "text": "febrero:",
+    "type": "word",
+    "start": 11.796,
+    "end": 12.457
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 12.783,
+    "end": 12.91
+  },
+  {
+    "text": "treinta",
+    "type": "word",
+    "start": 12.98,
+    "end": 13.27
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 13.34,
+    "end": 13.363
+  },
+  {
+    "text": "uno",
+    "type": "word",
+    "start": 13.41,
+    "end": 13.653
+  },
+  {
+    "text": "es",
+    "type": "word",
+    "start": 13.827,
+    "end": 13.978
+  },
+  {
+    "text": "domingo.",
+    "type": "word",
+    "start": 14.025,
+    "end": 14.652
+  },
+  {
+    "text": "Fuente:",
+    "type": "word",
+    "start": 15.035,
+    "end": 15.662
+  },
+  {
+    "text": "calendario",
+    "type": "word",
+    "start": 15.871,
+    "end": 16.568
+  },
+  {
+    "text": "2027",
+    "type": "word",
+    "start": 16.649,
+    "end": 17.705
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 17.775,
+    "end": 17.845
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 17.903,
+    "end": 17.972
+  },
+  {
+    "text": "Agencia",
+    "type": "word",
+    "start": 17.996,
+    "end": 18.356
+  },
+  {
+    "text": "Tributaria.",
+    "type": "word",
+    "start": 18.39,
+    "end": 19.087
+  },
+  {
+    "text": "Asesoría:",
+    "type": "word",
+    "start": 19.296,
+    "end": 20.086
+  },
+  {
+    "text": "pide",
+    "type": "word",
+    "start": 20.469,
+    "end": 20.701
+  },
+  {
+    "text": "ya",
+    "type": "word",
+    "start": 20.759,
+    "end": 20.829
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 20.875,
+    "end": 20.991
+  },
+  {
+    "text": "nóminas",
+    "type": "word",
+    "start": 21.061,
+    "end": 21.374
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 21.409,
+    "end": 21.455
+  },
+  {
+    "text": "diciembre.",
+    "type": "word",
+    "start": 21.502,
+    "end": 22.129
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 22.512,
+    "end": 22.64
+  },
+  {
+    "text": "eres",
+    "type": "word",
+    "start": 22.686,
+    "end": 22.825
+  },
+  {
+    "text": "asesoría,",
+    "type": "word",
+    "start": 22.872,
+    "end": 23.452
+  },
+  {
+    "text": "sigue",
+    "type": "word",
+    "start": 23.522,
+    "end": 23.801
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 23.847,
+    "end": 23.87
+  },
+  {
+    "text": "Laboralfai:",
+    "type": "word",
+    "start": 23.928,
+    "end": 24.718
+  },
+  {
+    "text": "te",
+    "type": "word",
+    "start": 25.043,
+    "end": 25.124
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 25.171,
+    "end": 25.229
+  },
+  {
+    "text": "contamos",
+    "type": "word",
+    "start": 25.264,
+    "end": 25.67
+  },
+  {
+    "text": "antes",
+    "type": "word",
+    "start": 25.728,
+    "end": 25.949
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 26.007,
+    "end": 26.088
+  },
+  {
+    "text": "nadie.",
+    "type": "word",
+    "start": 26.134,
+    "end": 26.843
+  }
+]

@@ -1,0 +1,117 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Retenciones del cuarto trimestre? El ciento once vence el veinte de enero.",
+   "caption": "¿Retenciones del 4.º trimestre? El 111 vence el 20 de enero.",
+   "hl": [
+    "111",
+    "20"
+   ],
+   "title": [
+    "¿Retenciones",
+    "del *4.º trimestre?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Modelos 111 y 115 · 4T 2026",
+    "big": "20/01",
+    "line1": "último día para",
+    "line2": "presentarlos en 2027"
+   }
+  },
+  {
+   "say": "El ciento quince, igual. Domiciliados, hasta el quince.",
+   "caption": "El 115, igual. Domiciliados, hasta el 15.",
+   "hl": [
+    "115,",
+    "15."
+   ],
+   "title": [
+    "Domiciliados:",
+    "hasta el *15*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "calendario",
+      "label": "15 de enero",
+      "sub": "111 y 115 domiciliados"
+     },
+     {
+      "icon": "calendario",
+      "label": "20 de enero",
+      "sub": "111 y 115 sin domiciliar"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El resumen ciento noventa, hasta el uno de febrero: el treinta y uno es domingo.",
+   "caption": "El resumen 190, hasta el 1 de febrero: el 31 es domingo.",
+   "hl": [
+    "190,",
+    "febrero:"
+   ],
+   "title": [
+    "El 190, hasta",
+    "el *1 de febrero*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Modelo 190 · resumen anual 2026",
+    "big": "1/02",
+    "line1": "el 31 de enero de 2027",
+    "line2": "cae en domingo"
+   }
+  },
+  {
+   "say": "Fuente: calendario 2027 de la Agencia Tributaria.",
+   "hl": [
+    "Agencia",
+    "Tributaria."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · AEAT",
+    "big": "2027",
+    "line1": "Calendario",
+    "line2": "del contribuyente"
+   }
+  },
+  {
+   "say": "Asesoría: pide ya las nóminas de diciembre.",
+   "hl": [
+    "Asesoría:",
+    "diciembre."
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Pide las nóminas de diciembre",
+     "Cuadra retenciones del trimestre",
+     "Domicilia hasta el 15 de enero"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}
