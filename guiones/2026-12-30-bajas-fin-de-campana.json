@@ -1,0 +1,105 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Se acaban los contratos de Navidad y te llueven las bajas?",
+   "hl": [
+    "bajas"
+   ],
+   "title": [
+    "¿Fin de campaña?",
+    "Te llueven las *bajas*"
+   ],
+   "visual": {
+    "type": "chat",
+    "items": [
+     "El día 7 se van cuatro",
+     "¿Me das de baja a Ana?",
+     "Ah, y a Luis también"
+    ]
+   }
+  },
+  {
+   "say": "Cada cliente avisa a su manera: por WhatsApp, email o llamando.",
+   "hl": [
+    "WhatsApp",
+    "email"
+   ],
+   "title": [
+    "Cada cliente",
+    "avisa *a su manera*"
+   ],
+   "visual": {
+    "type": "checks",
+    "items": [
+     "WhatsApp",
+     "Email",
+     "Llamadas"
+    ],
+    "color": "navy",
+    "icon": "x"
+   }
+  },
+  {
+   "say": "Con Laboralfai, la empresa comunica cada baja desde su portal, con todos los datos.",
+   "hl": [
+    "portal"
+   ],
+   "title": [
+    "La empresa la comunica",
+    "desde su *portal*"
+   ],
+   "visual": {
+    "type": "portal",
+    "fields": [
+     "Trabajador",
+     "DNI/NIE",
+     "Fecha de baja"
+    ],
+    "button": "Enviar a la asesoría",
+    "heading": "Nueva baja"
+   }
+  },
+  {
+   "say": "Tú las revisas y las validas en tu panel. Si alguna sale mal, la anulas desde el mismo sitio.",
+   "hl": [
+    "validas",
+    "anulas"
+   ],
+   "title": [
+    "Tú revisas,",
+    "*validas* o anulas"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "La empresa comunica",
+      "sub": "Desde su portal"
+     },
+     {
+      "icon": "lupa",
+      "label": "Tú revisas",
+      "sub": "En tu panel"
+     },
+     {
+      "icon": "check",
+      "label": "Validas o anulas",
+      "sub": "Desde el mismo sitio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "title": [
+    "Tú mantienes",
+    "el *control*"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}

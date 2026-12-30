@@ -1,0 +1,392 @@
+[
+  {
+    "text": "¿Se",
+    "type": "word",
+    "start": 0,
+    "end": 0.174
+  },
+  {
+    "text": "acaban",
+    "type": "word",
+    "start": 0.197,
+    "end": 0.441
+  },
+  {
+    "text": "los",
+    "type": "word",
+    "start": 0.464,
+    "end": 0.557
+  },
+  {
+    "text": "contratos",
+    "type": "word",
+    "start": 0.604,
+    "end": 1.022
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 1.057,
+    "end": 1.103
+  },
+  {
+    "text": "Navidad",
+    "type": "word",
+    "start": 1.149,
+    "end": 1.591
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 1.683,
+    "end": 1.765
+  },
+  {
+    "text": "te",
+    "type": "word",
+    "start": 1.834,
+    "end": 1.916
+  },
+  {
+    "text": "llueven",
+    "type": "word",
+    "start": 1.939,
+    "end": 2.194
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 2.218,
+    "end": 2.334
+  },
+  {
+    "text": "bajas?",
+    "type": "word",
+    "start": 2.392,
+    "end": 2.995
+  },
+  {
+    "text": "Cada",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.541
+  },
+  {
+    "text": "cliente",
+    "type": "word",
+    "start": 3.587,
+    "end": 3.971
+  },
+  {
+    "text": "avisa",
+    "type": "word",
+    "start": 4.017,
+    "end": 4.238
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 4.261,
+    "end": 4.284
+  },
+  {
+    "text": "su",
+    "type": "word",
+    "start": 4.319,
+    "end": 4.412
+  },
+  {
+    "text": "manera:",
+    "type": "word",
+    "start": 4.47,
+    "end": 4.981
+  },
+  {
+    "text": "por",
+    "type": "word",
+    "start": 5.364,
+    "end": 5.538
+  },
+  {
+    "text": "WhatsApp,",
+    "type": "word",
+    "start": 5.596,
+    "end": 6.177
+  },
+  {
+    "text": "email",
+    "type": "word",
+    "start": 6.293,
+    "end": 6.769
+  },
+  {
+    "text": "o",
+    "type": "word",
+    "start": 7.152,
+    "end": 7.268
+  },
+  {
+    "text": "llamando.",
+    "type": "word",
+    "start": 7.291,
+    "end": 7.918
+  },
+  {
+    "text": "Con",
+    "type": "word",
+    "start": 8.731,
+    "end": 8.905
+  },
+  {
+    "text": "Laboralfai,",
+    "type": "word",
+    "start": 8.94,
+    "end": 9.706
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 9.857,
+    "end": 9.927
+  },
+  {
+    "text": "empresa",
+    "type": "word",
+    "start": 9.95,
+    "end": 10.321
+  },
+  {
+    "text": "comunica",
+    "type": "word",
+    "start": 10.368,
+    "end": 10.844
+  },
+  {
+    "text": "cada",
+    "type": "word",
+    "start": 10.902,
+    "end": 11.099
+  },
+  {
+    "text": "baja",
+    "type": "word",
+    "start": 11.146,
+    "end": 11.517
+  },
+  {
+    "text": "desde",
+    "type": "word",
+    "start": 11.761,
+    "end": 12.016
+  },
+  {
+    "text": "su",
+    "type": "word",
+    "start": 12.051,
+    "end": 12.144
+  },
+  {
+    "text": "portal,",
+    "type": "word",
+    "start": 12.202,
+    "end": 12.806
+  },
+  {
+    "text": "con",
+    "type": "word",
+    "start": 13.247,
+    "end": 13.398
+  },
+  {
+    "text": "todos",
+    "type": "word",
+    "start": 13.444,
+    "end": 13.63
+  },
+  {
+    "text": "los",
+    "type": "word",
+    "start": 13.688,
+    "end": 13.804
+  },
+  {
+    "text": "datos.",
+    "type": "word",
+    "start": 13.851,
+    "end": 14.362
+  },
+  {
+    "text": "Tú",
+    "type": "word",
+    "start": 14.571,
+    "end": 14.71
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 14.768,
+    "end": 14.849
+  },
+  {
+    "text": "revisas",
+    "type": "word",
+    "start": 14.919,
+    "end": 15.395
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 15.511,
+    "end": 15.581
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 15.662,
+    "end": 15.767
+  },
+  {
+    "text": "validas",
+    "type": "word",
+    "start": 15.813,
+    "end": 16.115
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 16.173,
+    "end": 16.231
+  },
+  {
+    "text": "tu",
+    "type": "word",
+    "start": 16.278,
+    "end": 16.359
+  },
+  {
+    "text": "panel.",
+    "type": "word",
+    "start": 16.417,
+    "end": 16.87
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 17.311,
+    "end": 17.427
+  },
+  {
+    "text": "alguna",
+    "type": "word",
+    "start": 17.473,
+    "end": 17.775
+  },
+  {
+    "text": "sale",
+    "type": "word",
+    "start": 17.81,
+    "end": 18.019
+  },
+  {
+    "text": "mal,",
+    "type": "word",
+    "start": 18.077,
+    "end": 18.367
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 18.518,
+    "end": 18.634
+  },
+  {
+    "text": "anulas",
+    "type": "word",
+    "start": 18.681,
+    "end": 18.983
+  },
+  {
+    "text": "desde",
+    "type": "word",
+    "start": 19.018,
+    "end": 19.18
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 19.203,
+    "end": 19.25
+  },
+  {
+    "text": "mismo",
+    "type": "word",
+    "start": 19.308,
+    "end": 19.575
+  },
+  {
+    "text": "sitio.",
+    "type": "word",
+    "start": 19.621,
+    "end": 20.097
+  },
+  {
+    "text": "Ellos",
+    "type": "word",
+    "start": 20.539,
+    "end": 20.736
+  },
+  {
+    "text": "introducen",
+    "type": "word",
+    "start": 20.806,
+    "end": 21.247
+  },
+  {
+    "text": "los",
+    "type": "word",
+    "start": 21.293,
+    "end": 21.421
+  },
+  {
+    "text": "datos.",
+    "type": "word",
+    "start": 21.467,
+    "end": 21.978
+  },
+  {
+    "text": "Laboralfai",
+    "type": "word",
+    "start": 22.582,
+    "end": 23.29
+  },
+  {
+    "text": "automatiza.",
+    "type": "word",
+    "start": 23.383,
+    "end": 24.3
+  },
+  {
+    "text": "Tú",
+    "type": "word",
+    "start": 24.683,
+    "end": 24.834
+  },
+  {
+    "text": "mantienes",
+    "type": "word",
+    "start": 24.881,
+    "end": 25.264
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 25.31,
+    "end": 25.368
+  },
+  {
+    "text": "control.",
+    "type": "word",
+    "start": 25.426,
+    "end": 26.193
+  }
+]
