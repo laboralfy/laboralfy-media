@@ -1,0 +1,30 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {"say": "¿Una falta de hace más de seis meses? Ya no se puede sancionar.",
+   "caption": "¿Una falta de hace más de 6 meses? Ya no se puede sancionar.",
+   "hl": ["6", "meses?", "sancionar."],
+   "title": ["¿Falta de hace", "más de *6 meses?*"],
+   "visual": {"type": "card", "kicker": "Prescripción de faltas", "big": "6 meses", "line1": "desde que se cometió,", "line2": "en todo caso"}},
+  {"say": "Y desde que la empresa lo sabe: diez días si es leve, veinte si es grave y sesenta si es muy grave.",
+   "caption": "Y desde que la empresa lo sabe: 10 días si es leve, 20 si es grave y 60 si es muy grave.",
+   "hl": ["10", "20", "60"],
+   "title": ["Desde que la", "empresa *lo sabe*"],
+   "visual": {"type": "flow", "items": [
+     {"icon": "reloj", "label": "Leve: 10 días", "sub": "desde que la empresa lo sabe"},
+     {"icon": "reloj", "label": "Grave: 20 días", "sub": "desde que la empresa lo sabe"},
+     {"icon": "reloj", "label": "Muy grave: 60 días", "sub": "y nunca más de 6 meses"}]}},
+  {"say": "Fuente: artículo sesenta punto dos del Estatuto de los Trabajadores.",
+   "caption": "Fuente: artículo 60.2 del Estatuto de los Trabajadores.",
+   "hl": ["60.2"],
+   "title": ["Fuente", "*oficial*"],
+   "visual": {"type": "card", "kicker": "Fuente oficial · BOE", "big": "Art. 60.2", "line1": "Estatuto de los", "line2": "Trabajadores"}},
+  {"say": "Asesoría: anota cuándo se cometió y cuándo lo supo tu cliente.",
+   "hl": ["Asesoría:", "cometió", "supo"],
+   "title": ["Para tu *asesoría*"],
+   "visual": {"type": "checks", "color": "blue", "icon": "check", "items": ["Fecha en que se cometió", "Fecha en que lo supo la empresa", "Sanción antes de que prescriba"]}},
+  {"say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": ["asesoría,"],
+   "visual": {"type": "end"}}
+ ]
+}
