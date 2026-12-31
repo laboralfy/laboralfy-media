@@ -1,0 +1,362 @@
+[
+  {
+    "text": "¿Tu",
+    "type": "word",
+    "start": 0,
+    "end": 0.151
+  },
+  {
+    "text": "propósito",
+    "type": "word",
+    "start": 0.197,
+    "end": 0.697
+  },
+  {
+    "text": "para",
+    "type": "word",
+    "start": 0.743,
+    "end": 0.906
+  },
+  {
+    "text": "2027?",
+    "type": "word",
+    "start": 0.94,
+    "end": 2.229
+  },
+  {
+    "text": "Menos",
+    "type": "word",
+    "start": 2.612,
+    "end": 2.879
+  },
+  {
+    "text": "llamadas",
+    "type": "word",
+    "start": 2.914,
+    "end": 3.228
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 3.274,
+    "end": 3.332
+  },
+  {
+    "text": "clientes.",
+    "type": "word",
+    "start": 3.355,
+    "end": 4.156
+  },
+  {
+    "text": "Con",
+    "type": "word",
+    "start": 4.54,
+    "end": 4.702
+  },
+  {
+    "text": "Laboralfai,",
+    "type": "word",
+    "start": 4.737,
+    "end": 5.492
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 5.642,
+    "end": 5.7
+  },
+  {
+    "text": "empresa",
+    "type": "word",
+    "start": 5.724,
+    "end": 6.084
+  },
+  {
+    "text": "prepara",
+    "type": "word",
+    "start": 6.118,
+    "end": 6.467
+  },
+  {
+    "text": "sus",
+    "type": "word",
+    "start": 6.502,
+    "end": 6.664
+  },
+  {
+    "text": "altas",
+    "type": "word",
+    "start": 6.722,
+    "end": 6.966
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 7.024,
+    "end": 7.059
+  },
+  {
+    "text": "bajas",
+    "type": "word",
+    "start": 7.105,
+    "end": 7.338
+  },
+  {
+    "text": "en",
+    "type": "word",
+    "start": 7.396,
+    "end": 7.442
+  },
+  {
+    "text": "su",
+    "type": "word",
+    "start": 7.488,
+    "end": 7.581
+  },
+  {
+    "text": "portal.",
+    "type": "word",
+    "start": 7.628,
+    "end": 8.231
+  },
+  {
+    "text": "Y",
+    "type": "word",
+    "start": 8.615,
+    "end": 8.684
+  },
+  {
+    "text": "comprueba",
+    "type": "word",
+    "start": 8.766,
+    "end": 9.23
+  },
+  {
+    "text": "ella",
+    "type": "word",
+    "start": 9.323,
+    "end": 9.462
+  },
+  {
+    "text": "misma",
+    "type": "word",
+    "start": 9.52,
+    "end": 9.95
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 10.101,
+    "end": 10.252
+  },
+  {
+    "text": "NAF,",
+    "type": "word",
+    "start": 10.321,
+    "end": 10.762
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 10.971,
+    "end": 11.088
+  },
+  {
+    "text": "permiso",
+    "type": "word",
+    "start": 11.146,
+    "end": 11.471
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 11.505,
+    "end": 11.564
+  },
+  {
+    "text": "trabajo",
+    "type": "word",
+    "start": 11.598,
+    "end": 12.109
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 12.55,
+    "end": 12.632
+  },
+  {
+    "text": "si",
+    "type": "word",
+    "start": 12.713,
+    "end": 12.817
+  },
+  {
+    "text": "alguien",
+    "type": "word",
+    "start": 12.864,
+    "end": 13.131
+  },
+  {
+    "text": "sigue",
+    "type": "word",
+    "start": 13.212,
+    "end": 13.433
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 13.479,
+    "end": 13.537
+  },
+  {
+    "text": "baja",
+    "type": "word",
+    "start": 13.584,
+    "end": 13.804
+  },
+  {
+    "text": "médica.",
+    "type": "word",
+    "start": 13.851,
+    "end": 14.466
+  },
+  {
+    "text": "Tú",
+    "type": "word",
+    "start": 14.907,
+    "end": 15.047
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 15.093,
+    "end": 15.163
+  },
+  {
+    "text": "revisas",
+    "type": "word",
+    "start": 15.232,
+    "end": 15.732
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 15.883,
+    "end": 15.952
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 16.034,
+    "end": 16.103
+  },
+  {
+    "text": "validas",
+    "type": "word",
+    "start": 16.15,
+    "end": 16.475
+  },
+  {
+    "text": "cuando",
+    "type": "word",
+    "start": 16.521,
+    "end": 16.753
+  },
+  {
+    "text": "quieras.",
+    "type": "word",
+    "start": 16.811,
+    "end": 17.334
+  },
+  {
+    "text": "Así",
+    "type": "word",
+    "start": 17.938,
+    "end": 18.193
+  },
+  {
+    "text": "se",
+    "type": "word",
+    "start": 18.239,
+    "end": 18.298
+  },
+  {
+    "text": "agilizan",
+    "type": "word",
+    "start": 18.321,
+    "end": 18.704
+  },
+  {
+    "text": "las",
+    "type": "word",
+    "start": 18.739,
+    "end": 18.843
+  },
+  {
+    "text": "gestiones.",
+    "type": "word",
+    "start": 18.89,
+    "end": 19.621
+  },
+  {
+    "text": "Ellos",
+    "type": "word",
+    "start": 19.795,
+    "end": 20.016
+  },
+  {
+    "text": "introducen",
+    "type": "word",
+    "start": 20.085,
+    "end": 20.492
+  },
+  {
+    "text": "los",
+    "type": "word",
+    "start": 20.515,
+    "end": 20.654
+  },
+  {
+    "text": "datos.",
+    "type": "word",
+    "start": 20.701,
+    "end": 21.235
+  },
+  {
+    "text": "Laboralfai",
+    "type": "word",
+    "start": 21.479,
+    "end": 22.117
+  },
+  {
+    "text": "automatiza.",
+    "type": "word",
+    "start": 22.152,
+    "end": 23
+  },
+  {
+    "text": "Tú",
+    "type": "word",
+    "start": 23.325,
+    "end": 23.476
+  },
+  {
+    "text": "mantienes",
+    "type": "word",
+    "start": 23.534,
+    "end": 23.917
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 23.975,
+    "end": 24.044
+  },
+  {
+    "text": "control.",
+    "type": "word",
+    "start": 24.103,
+    "end": 24.892
+  }
+]

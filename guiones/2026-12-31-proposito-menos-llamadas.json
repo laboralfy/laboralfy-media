@@ -1,0 +1,24 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {"say": "¿Tu propósito para 2027? Menos llamadas de clientes.",
+   "hl": ["llamadas"],
+   "title": ["¿Propósito *2027?*", "Menos *llamadas*"],
+   "visual": {"type": "chat", "items": ["¿Me das de alta a Marta?", "¿Pedro sigue de baja?", "¿Tiene permiso de trabajo?"], "strike": true}},
+  {"say": "Con Laboralfai, la empresa prepara sus altas y bajas en su portal.",
+   "hl": ["altas", "bajas", "portal"],
+   "title": ["Altas y bajas", "desde su *portal*"],
+   "visual": {"type": "portal", "fields": ["Trabajador", "DNI/NIE", "Fecha de alta"], "button": "Enviar a la asesoría"}},
+  {"say": "Y comprueba ella misma el NAF, el permiso de trabajo y si alguien sigue de baja médica.",
+   "hl": ["NAF", "permiso", "baja"],
+   "title": ["Lo comprueba", "*ella misma*"],
+   "visual": {"type": "checks", "items": ["NAF del trabajador", "Permiso de trabajo", "¿Baja o alta médica? (IDC)"], "color": "green", "icon": "check"}},
+  {"say": "Tú lo revisas y lo validas cuando quieras. Así se agilizan las gestiones.",
+   "hl": ["validas", "agilizan"],
+   "title": ["Tú *validas,*", "cuando quieras"],
+   "visual": {"type": "flow", "items": [{"icon": "empresa", "label": "La empresa prepara", "sub": "Altas, bajas y consultas"}, {"icon": "lupa", "label": "Tú revisas", "sub": "En tu panel"}, {"icon": "check", "label": "Validas", "sub": "Cuando quieras"}]}},
+  {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "title": ["Tú mantienes", "el *control*"],
+   "visual": {"type": "end"}}
+ ]
+}
