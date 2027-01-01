@@ -1,0 +1,24 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {"say": "¿Empresa de limpieza? Una limpiadora se pone de baja y mañana entra su sustituta.",
+   "hl": ["limpieza", "sustituta"],
+   "title": ["¿Empresa de", "*limpieza?*"],
+   "visual": {"type": "chat", "items": ["¿Lucía sigue de baja?", "Mañana entra Ana a cubrirla", "¿Le das el alta hoy?"], "strike": true}},
+  {"say": "Con Laboralfai, la empresa consulta en su portal si sigue de baja médica.",
+   "hl": ["baja", "portal"],
+   "title": ["¿Sigue de", "*baja médica?*"],
+   "visual": {"type": "checks", "items": ["Consulta del IDC", "¿Baja o alta médica?", "Sin emails ni llamadas"], "color": "blue", "icon": "check"}},
+  {"say": "Y deja preparada el alta de la sustituta, con el NAF comprobado.",
+   "hl": ["alta", "NAF"],
+   "title": ["El alta de la", "*sustituta*"],
+   "visual": {"type": "portal", "fields": ["Trabajadora", "DNI/NIE", "NAF comprobado"], "button": "Enviar a la asesoría"}},
+  {"say": "Tú la revisas y la validas en tu panel. Así se agilizan las gestiones.",
+   "hl": ["validas", "agilizan"],
+   "title": ["Tú *validas*", "en tu panel"],
+   "visual": {"type": "flow", "items": [{"icon": "empresa", "label": "La empresa consulta", "sub": "Y prepara el alta"}, {"icon": "lupa", "label": "Tú revisas", "sub": "En tu panel"}, {"icon": "check", "label": "Validas", "sub": "Alta lista"}]}},
+  {"say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "title": ["Tú mantienes", "el *control*"],
+   "visual": {"type": "end"}}
+ ]
+}

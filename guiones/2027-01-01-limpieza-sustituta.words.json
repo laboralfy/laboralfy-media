@@ -1,0 +1,317 @@
+[
+  {
+    "text": "¿Empresa",
+    "start": 0,
+    "end": 0.441
+  },
+  {
+    "text": "de",
+    "start": 0.464,
+    "end": 0.511
+  },
+  {
+    "text": "limpieza?",
+    "start": 0.534,
+    "end": 1.231
+  },
+  {
+    "text": "Una",
+    "start": 1.834,
+    "end": 2.032
+  },
+  {
+    "text": "limpiadora",
+    "start": 2.078,
+    "end": 2.589
+  },
+  {
+    "text": "se",
+    "start": 2.647,
+    "end": 2.728
+  },
+  {
+    "text": "pone",
+    "start": 2.786,
+    "end": 2.984
+  },
+  {
+    "text": "de",
+    "start": 3.019,
+    "end": 3.077
+  },
+  {
+    "text": "baja",
+    "start": 3.123,
+    "end": 3.46
+  },
+  {
+    "text": "y",
+    "start": 3.634,
+    "end": 3.715
+  },
+  {
+    "text": "mañana",
+    "start": 3.785,
+    "end": 4.087
+  },
+  {
+    "text": "entra",
+    "start": 4.133,
+    "end": 4.354
+  },
+  {
+    "text": "su",
+    "start": 4.377,
+    "end": 4.47
+  },
+  {
+    "text": "sustituta.",
+    "start": 4.505,
+    "end": 5.271
+  },
+  {
+    "text": "Con",
+    "start": 5.875,
+    "end": 6.049
+  },
+  {
+    "text": "Laboralfai,",
+    "start": 6.095,
+    "end": 6.803
+  },
+  {
+    "text": "la",
+    "start": 6.978,
+    "end": 7.047
+  },
+  {
+    "text": "empresa",
+    "start": 7.07,
+    "end": 7.407
+  },
+  {
+    "text": "consulta",
+    "start": 7.454,
+    "end": 7.918
+  },
+  {
+    "text": "en",
+    "start": 7.941,
+    "end": 7.988
+  },
+  {
+    "text": "su",
+    "start": 8.034,
+    "end": 8.127
+  },
+  {
+    "text": "portal",
+    "start": 8.173,
+    "end": 8.591
+  },
+  {
+    "text": "si",
+    "start": 8.707,
+    "end": 8.858
+  },
+  {
+    "text": "sigue",
+    "start": 8.905,
+    "end": 9.114
+  },
+  {
+    "text": "de",
+    "start": 9.16,
+    "end": 9.218
+  },
+  {
+    "text": "baja",
+    "start": 9.253,
+    "end": 9.462
+  },
+  {
+    "text": "médica.",
+    "start": 9.52,
+    "end": 10.077
+  },
+  {
+    "text": "Y",
+    "start": 10.588,
+    "end": 10.658
+  },
+  {
+    "text": "deja",
+    "start": 10.739,
+    "end": 10.913
+  },
+  {
+    "text": "preparada",
+    "start": 10.96,
+    "end": 11.378
+  },
+  {
+    "text": "el",
+    "start": 11.413,
+    "end": 11.482
+  },
+  {
+    "text": "alta",
+    "start": 11.552,
+    "end": 11.726
+  },
+  {
+    "text": "de",
+    "start": 11.761,
+    "end": 11.807
+  },
+  {
+    "text": "la",
+    "start": 11.842,
+    "end": 11.9
+  },
+  {
+    "text": "sustituta,",
+    "start": 11.935,
+    "end": 12.701
+  },
+  {
+    "text": "con",
+    "start": 12.945,
+    "end": 13.108
+  },
+  {
+    "text": "el",
+    "start": 13.177,
+    "end": 13.259
+  },
+  {
+    "text": "NAF",
+    "start": 13.328,
+    "end": 13.932
+  },
+  {
+    "text": "comprobado.",
+    "start": 14.048,
+    "end": 14.814
+  },
+  {
+    "text": "Tú",
+    "start": 15.255,
+    "end": 15.395
+  },
+  {
+    "text": "la",
+    "start": 15.453,
+    "end": 15.511
+  },
+  {
+    "text": "revisas",
+    "start": 15.581,
+    "end": 16.045
+  },
+  {
+    "text": "y",
+    "start": 16.138,
+    "end": 16.196
+  },
+  {
+    "text": "la",
+    "start": 16.277,
+    "end": 16.335
+  },
+  {
+    "text": "validas",
+    "start": 16.382,
+    "end": 16.695
+  },
+  {
+    "text": "en",
+    "start": 16.753,
+    "end": 16.8
+  },
+  {
+    "text": "tu",
+    "start": 16.858,
+    "end": 16.927
+  },
+  {
+    "text": "panel.",
+    "start": 16.974,
+    "end": 17.403
+  },
+  {
+    "text": "Así",
+    "start": 17.647,
+    "end": 17.891
+  },
+  {
+    "text": "se",
+    "start": 17.937,
+    "end": 18.007
+  },
+  {
+    "text": "agilizan",
+    "start": 18.042,
+    "end": 18.437
+  },
+  {
+    "text": "las",
+    "start": 18.46,
+    "end": 18.576
+  },
+  {
+    "text": "gestiones.",
+    "start": 18.634,
+    "end": 19.284
+  },
+  {
+    "text": "Ellos",
+    "start": 19.725,
+    "end": 19.934
+  },
+  {
+    "text": "introducen",
+    "start": 19.992,
+    "end": 20.48
+  },
+  {
+    "text": "los",
+    "start": 20.515,
+    "end": 20.654
+  },
+  {
+    "text": "datos.",
+    "start": 20.701,
+    "end": 21.165
+  },
+  {
+    "text": "Laboralfai",
+    "start": 21.374,
+    "end": 22.082
+  },
+  {
+    "text": "automatiza.",
+    "start": 22.175,
+    "end": 23.023
+  },
+  {
+    "text": "Tú",
+    "start": 23.406,
+    "end": 23.545
+  },
+  {
+    "text": "mantienes",
+    "start": 23.592,
+    "end": 23.975
+  },
+  {
+    "text": "el",
+    "start": 24.033,
+    "end": 24.091
+  },
+  {
+    "text": "control.",
+    "start": 24.137,
+    "end": 24.845
+  }
+]

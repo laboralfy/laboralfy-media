@@ -75,6 +75,11 @@
    "id": 15,
    "tema": "Propósito de Año Nuevo: menos llamadas de clientes. La empresa prepara altas y bajas en su portal y comprueba ella misma el NAF, el permiso de trabajo y el IDC (baja o alta médica); la asesoría revisa y valida cuando quiere. Tema creado por Claude (regla del 30/12/2026: si no hay temas, crear uno)",
    "hecho": "2026-12-31"
+  },
+  {
+   "id": 16,
+   "tema": "Empresa de limpieza: una limpiadora se pone de baja y mañana entra su sustituta; la empresa consulta en su portal (IDC) si sigue de baja médica y deja preparada el alta de la sustituta con el NAF comprobado; la asesoría la revisa y la valida en su panel. Tema creado por Claude (regla del 30/12/2026: si no hay temas, crear uno)",
+   "hecho": "2027-01-01"
   }
  ]
 }
