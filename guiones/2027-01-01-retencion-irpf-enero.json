@@ -1,0 +1,105 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Por qué cambia tu retención de IRPF en enero? Se recalcula con lo que vas a cobrar en el año.",
+   "hl": [
+    "enero?",
+    "recalcula",
+    "año."
+   ],
+   "title": [
+    "¿Cambia tu IRPF",
+    "en *enero?*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Retención de IRPF",
+    "big": "Enero",
+    "line1": "el tipo se calcula",
+    "line2": "con lo previsto en el año"
+   }
+  },
+  {
+   "say": "¿Cambia tu sueldo o tus hijos? Díselo a la empresa y el tipo se regulariza.",
+   "hl": [
+    "sueldo",
+    "hijos?",
+    "regulariza."
+   ],
+   "title": [
+    "Si algo cambia,",
+    "se *regulariza*"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "usuarios",
+      "label": "Cambia tu situación",
+      "sub": "sueldo, hijos, pensiones..."
+     },
+     {
+      "icon": "doc",
+      "label": "Lo comunicas",
+      "sub": "a la empresa que paga"
+     },
+     {
+      "icon": "check",
+      "label": "Nuevo tipo",
+      "sub": "en las siguientes nóminas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fuente: Reglamento del IRPF, artículos ochenta y seis a ochenta y ocho.",
+   "caption": "Fuente: Reglamento del IRPF, artículos 86 a 88.",
+   "hl": [
+    "86",
+    "88."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial",
+    "big": "Arts. 86-88",
+    "line1": "Reglamento del IRPF",
+    "line2": "(RD 439/2007)"
+   }
+  },
+  {
+   "say": "Asesoría: revisa el tipo de la plantilla en la primera nómina.",
+   "hl": [
+    "Asesoría:",
+    "plantilla",
+    "primera"
+   ],
+   "title": [
+    "Para tu *asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "color": "blue",
+    "icon": "check",
+    "items": [
+     "Tipo de cada trabajador",
+     "Datos personales al día",
+     "Primera nómina de 2027"
+    ]
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "hl": [
+    "asesoría,"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}

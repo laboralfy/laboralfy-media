@@ -1,0 +1,352 @@
+[
+  {
+    "text": "¿Por",
+    "start": 0,
+    "end": 0.232
+  },
+  {
+    "text": "qué",
+    "start": 0.325,
+    "end": 0.557
+  },
+  {
+    "text": "cambia",
+    "start": 0.673,
+    "end": 1.01
+  },
+  {
+    "text": "tu",
+    "start": 1.045,
+    "end": 1.126
+  },
+  {
+    "text": "retención",
+    "start": 1.196,
+    "end": 1.707
+  },
+  {
+    "text": "de",
+    "start": 1.765,
+    "end": 1.892
+  },
+  {
+    "text": "IRPF",
+    "start": 2.009,
+    "end": 3.123
+  },
+  {
+    "text": "en",
+    "start": 3.367,
+    "end": 3.506
+  },
+  {
+    "text": "enero?",
+    "start": 3.564,
+    "end": 4.075
+  },
+  {
+    "text": "Se",
+    "start": 4.354,
+    "end": 4.481
+  },
+  {
+    "text": "recalcula",
+    "start": 4.54,
+    "end": 5.062
+  },
+  {
+    "text": "con",
+    "start": 5.108,
+    "end": 5.201
+  },
+  {
+    "text": "lo",
+    "start": 5.224,
+    "end": 5.294
+  },
+  {
+    "text": "que",
+    "start": 5.329,
+    "end": 5.399
+  },
+  {
+    "text": "vas",
+    "start": 5.445,
+    "end": 5.55
+  },
+  {
+    "text": "a",
+    "start": 5.596,
+    "end": 5.619
+  },
+  {
+    "text": "cobrar",
+    "start": 5.666,
+    "end": 5.979
+  },
+  {
+    "text": "en",
+    "start": 6.026,
+    "end": 6.072
+  },
+  {
+    "text": "el",
+    "start": 6.142,
+    "end": 6.211
+  },
+  {
+    "text": "año.",
+    "start": 6.246,
+    "end": 6.699
+  },
+  {
+    "text": "¿Cambia",
+    "start": 6.943,
+    "end": 7.361
+  },
+  {
+    "text": "tu",
+    "start": 7.407,
+    "end": 7.488
+  },
+  {
+    "text": "sueldo",
+    "start": 7.535,
+    "end": 7.953
+  },
+  {
+    "text": "o",
+    "start": 8.104,
+    "end": 8.173
+  },
+  {
+    "text": "tus",
+    "start": 8.231,
+    "end": 8.371
+  },
+  {
+    "text": "hijos?",
+    "start": 8.406,
+    "end": 8.94
+  },
+  {
+    "text": "Díselo",
+    "start": 9.451,
+    "end": 9.787
+  },
+  {
+    "text": "a",
+    "start": 9.81,
+    "end": 9.834
+  },
+  {
+    "text": "la",
+    "start": 9.857,
+    "end": 9.903
+  },
+  {
+    "text": "empresa",
+    "start": 9.927,
+    "end": 10.437
+  },
+  {
+    "text": "y",
+    "start": 10.588,
+    "end": 10.646
+  },
+  {
+    "text": "el",
+    "start": 10.681,
+    "end": 10.751
+  },
+  {
+    "text": "tipo",
+    "start": 10.82,
+    "end": 11.029
+  },
+  {
+    "text": "se",
+    "start": 11.064,
+    "end": 11.134
+  },
+  {
+    "text": "regulariza.",
+    "start": 11.192,
+    "end": 11.97
+  },
+  {
+    "text": "Fuente:",
+    "start": 12.481,
+    "end": 13.224
+  },
+  {
+    "text": "Reglamento",
+    "start": 13.398,
+    "end": 13.932
+  },
+  {
+    "text": "del",
+    "start": 13.99,
+    "end": 14.129
+  },
+  {
+    "text": "IRPF,",
+    "start": 14.245,
+    "end": 15.499
+  },
+  {
+    "text": "artículos",
+    "start": 15.94,
+    "end": 16.451
+  },
+  {
+    "text": "ochenta",
+    "start": 16.509,
+    "end": 16.858
+  },
+  {
+    "text": "y",
+    "start": 16.893,
+    "end": 16.916
+  },
+  {
+    "text": "seis",
+    "start": 16.963,
+    "end": 17.241
+  },
+  {
+    "text": "a",
+    "start": 17.357,
+    "end": 17.415
+  },
+  {
+    "text": "ochenta",
+    "start": 17.45,
+    "end": 17.799
+  },
+  {
+    "text": "y",
+    "start": 17.857,
+    "end": 17.88
+  },
+  {
+    "text": "ocho.",
+    "start": 17.926,
+    "end": 18.367
+  },
+  {
+    "text": "Asesoría:",
+    "start": 18.809,
+    "end": 19.61
+  },
+  {
+    "text": "revisa",
+    "start": 20.213,
+    "end": 20.504
+  },
+  {
+    "text": "el",
+    "start": 20.527,
+    "end": 20.585
+  },
+  {
+    "text": "tipo",
+    "start": 20.678,
+    "end": 20.898
+  },
+  {
+    "text": "de",
+    "start": 20.945,
+    "end": 20.991
+  },
+  {
+    "text": "la",
+    "start": 21.015,
+    "end": 21.061
+  },
+  {
+    "text": "plantilla",
+    "start": 21.096,
+    "end": 21.514
+  },
+  {
+    "text": "en",
+    "start": 21.549,
+    "end": 21.595
+  },
+  {
+    "text": "la",
+    "start": 21.641,
+    "end": 21.7
+  },
+  {
+    "text": "primera",
+    "start": 21.734,
+    "end": 22.059
+  },
+  {
+    "text": "nómina.",
+    "start": 22.106,
+    "end": 22.593
+  },
+  {
+    "text": "Si",
+    "start": 22.977,
+    "end": 23.139
+  },
+  {
+    "text": "eres",
+    "start": 23.174,
+    "end": 23.302
+  },
+  {
+    "text": "asesoría,",
+    "start": 23.36,
+    "end": 23.94
+  },
+  {
+    "text": "sigue",
+    "start": 24.01,
+    "end": 24.265
+  },
+  {
+    "text": "a",
+    "start": 24.312,
+    "end": 24.335
+  },
+  {
+    "text": "Laboralfai:",
+    "start": 24.393,
+    "end": 25.101
+  },
+  {
+    "text": "te",
+    "start": 25.345,
+    "end": 25.426
+  },
+  {
+    "text": "lo",
+    "start": 25.473,
+    "end": 25.542
+  },
+  {
+    "text": "contamos",
+    "start": 25.577,
+    "end": 25.914
+  },
+  {
+    "text": "antes",
+    "start": 25.96,
+    "end": 26.169
+  },
+  {
+    "text": "que",
+    "start": 26.216,
+    "end": 26.285
+  },
+  {
+    "text": "nadie.",
+    "start": 26.332,
+    "end": 26.982
+  }
+]
