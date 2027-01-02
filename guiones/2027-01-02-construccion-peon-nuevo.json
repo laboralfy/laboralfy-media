@@ -1,0 +1,107 @@
+{
+ "tag": "ASÍ FUNCIONA",
+ "scenes": [
+  {
+   "say": "¿Empresa de construcción? Lunes a las siete: entra un peón nuevo en la obra.",
+   "hl": [
+    "construcción",
+    "peón"
+   ],
+   "title": [
+    "¿Peón nuevo",
+    "en la *obra?*"
+   ],
+   "visual": {
+    "type": "chat",
+    "items": [
+     "Hoy entra un peón nuevo",
+     "¿Tiene permiso de trabajo?",
+     "¿Y su NAF? Te lo paso luego"
+    ],
+    "strike": true
+   }
+  },
+  {
+   "say": "Con Laboralfai, la empresa comprueba en su portal su NAF y su permiso de trabajo.",
+   "hl": [
+    "NAF",
+    "permiso"
+   ],
+   "title": [
+    "Lo comprueba",
+    "la *empresa*"
+   ],
+   "visual": {
+    "type": "checks",
+    "items": [
+     "NAF comprobado",
+     "Permiso de trabajo comprobado",
+     "Desde su portal"
+    ],
+    "color": "blue",
+    "icon": "check"
+   }
+  },
+  {
+   "say": "Y deja el alta preparada, con la categoría equivalente de esa empresa.",
+   "hl": [
+    "alta",
+    "categoría"
+   ],
+   "title": [
+    "Categoría",
+    "*correcta*"
+   ],
+   "visual": {
+    "type": "portal",
+    "fields": [
+     "Trabajador",
+     "DNI/NIE",
+     "Categoría equivalente"
+    ],
+    "button": "Enviar a la asesoría"
+   }
+  },
+  {
+   "say": "Tú la revisas y la validas en tu panel. Así se agilizan las gestiones.",
+   "hl": [
+    "validas",
+    "agilizan"
+   ],
+   "title": [
+    "Tú *validas*",
+    "en tu panel"
+   ],
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "empresa",
+      "label": "La empresa comprueba",
+      "sub": "Y prepara el alta"
+     },
+     {
+      "icon": "lupa",
+      "label": "Tú revisas",
+      "sub": "En tu panel"
+     },
+     {
+      "icon": "check",
+      "label": "Validas",
+      "sub": "Alta lista"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ellos introducen los datos. Laboralfai automatiza. Tú mantienes el control.",
+   "title": [
+    "Tú mantienes",
+    "el *control*"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}

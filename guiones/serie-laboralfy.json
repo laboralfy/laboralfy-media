@@ -80,6 +80,11 @@
    "id": 16,
    "tema": "Empresa de limpieza: una limpiadora se pone de baja y mañana entra su sustituta; la empresa consulta en su portal (IDC) si sigue de baja médica y deja preparada el alta de la sustituta con el NAF comprobado; la asesoría la revisa y la valida en su panel. Tema creado por Claude (regla del 30/12/2026: si no hay temas, crear uno)",
    "hecho": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "tema": "Empresa de construcción: lunes a las 7 entra un peón nuevo en la obra; la empresa comprueba en su portal su NAF y su permiso de trabajo y deja el alta preparada con la categoría equivalente de esa empresa; la asesoría la revisa y la valida en su panel. Tema creado por Claude (regla del 30/12/2026: si no hay temas, crear uno)",
+   "hecho": "2027-01-02"
   }
  ]
 }
