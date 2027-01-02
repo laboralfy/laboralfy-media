@@ -1,0 +1,113 @@
+{
+ "tag": "LABORAL AL DÍA",
+ "scenes": [
+  {
+   "say": "¿Tu cliente cobró la ayuda por la crisis? Hasta el treinta y uno de enero no puede despedir por ella.",
+   "caption": "¿Tu cliente cobró la ayuda por la crisis? Hasta el 31 de enero no puede despedir por ella.",
+   "hl": [
+    "ayuda",
+    "31",
+    "enero"
+   ],
+   "title": [
+    "¿Cobró la *ayuda?*",
+    "No puede despedir"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Hasta el",
+    "big": "31/01",
+    "line1": "sin despidos por",
+    "line2": "la crisis energética"
+   }
+  },
+  {
+   "say": "Ni por fuerza mayor ni por causas empresariales.",
+   "hl": [
+    "fuerza",
+    "mayor",
+    "empresariales."
+   ],
+   "title": [
+    "¿Qué *causas?*"
+   ],
+   "visual": {
+    "type": "checks",
+    "items": [
+     "Fuerza mayor",
+     "Causas económicas",
+     "Técnicas u organizativas",
+     "De producción"
+    ],
+    "color": "navy",
+    "icon": "x"
+   }
+  },
+  {
+   "say": "Si lo hace: despido nulo y devuelve la ayuda.",
+   "hl": [
+    "nulo",
+    "devolver"
+   ],
+   "title": [
+    "Si lo *incumple*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Consecuencia",
+    "big": "Nulo",
+    "line1": "el despido",
+    "line2": "+ devolver la ayuda"
+   }
+  },
+  {
+   "say": "Fuente: Real Decreto-ley cuarenta y nueve, pendiente de convalidar.",
+   "caption": "Fuente: Real Decreto-ley 49/2026, pendiente de convalidar.",
+   "hl": [
+    "pendiente",
+    "convalidar."
+   ],
+   "title": [
+    "Fuente",
+    "*oficial*"
+   ],
+   "visual": {
+    "type": "card",
+    "kicker": "Fuente oficial · BOE 22/12/2026",
+    "big": "49/2026",
+    "line1": "Real Decreto-ley, art. 18",
+    "line2": "pendiente de convalidar"
+   }
+  },
+  {
+   "say": "Asesoría: revisa transporte y campo.",
+   "hl": [
+    "transporte",
+    "campo."
+   ],
+   "title": [
+    "Para tu",
+    "*asesoría*"
+   ],
+   "visual": {
+    "type": "checks",
+    "items": [
+     "Transporte por carretera",
+     "Agricultura y pesca",
+     "Llamamientos de fijos discontinuos"
+    ],
+    "color": "blue",
+    "icon": "check"
+   }
+  },
+  {
+   "say": "Si eres asesoría, sigue a Laboralfai: te lo contamos antes que nadie.",
+   "title": [
+    "Síguenos"
+   ],
+   "visual": {
+    "type": "end"
+   }
+  }
+ ]
+}

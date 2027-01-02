@@ -1,0 +1,380 @@
+[
+  {
+    "text": "¿Tu",
+    "type": "word",
+    "start": 0,
+    "end": 0.186
+  },
+  {
+    "text": "cliente",
+    "type": "word",
+    "start": 0.221,
+    "end": 0.546
+  },
+  {
+    "text": "cobró",
+    "type": "word",
+    "start": 0.592,
+    "end": 0.824
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 0.859,
+    "end": 0.917
+  },
+  {
+    "text": "ayuda",
+    "type": "word",
+    "start": 0.94,
+    "end": 1.184
+  },
+  {
+    "text": "por",
+    "type": "word",
+    "start": 1.231,
+    "end": 1.335
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 1.382,
+    "end": 1.44
+  },
+  {
+    "text": "crisis?",
+    "type": "word",
+    "start": 1.474,
+    "end": 2.171
+  },
+  {
+    "text": "Hasta",
+    "type": "word",
+    "start": 2.45,
+    "end": 2.74
+  },
+  {
+    "text": "el",
+    "type": "word",
+    "start": 2.775,
+    "end": 2.821
+  },
+  {
+    "text": "treinta",
+    "type": "word",
+    "start": 2.879,
+    "end": 3.181
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 3.251,
+    "end": 3.274
+  },
+  {
+    "text": "uno",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.437
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 3.483,
+    "end": 3.541
+  },
+  {
+    "text": "enero",
+    "type": "word",
+    "start": 3.564,
+    "end": 3.913
+  },
+  {
+    "text": "no",
+    "type": "word",
+    "start": 4.04,
+    "end": 4.168
+  },
+  {
+    "text": "puede",
+    "type": "word",
+    "start": 4.214,
+    "end": 4.4
+  },
+  {
+    "text": "despedir",
+    "type": "word",
+    "start": 4.435,
+    "end": 4.807
+  },
+  {
+    "text": "por",
+    "type": "word",
+    "start": 4.853,
+    "end": 5.004
+  },
+  {
+    "text": "ella.",
+    "type": "word",
+    "start": 5.062,
+    "end": 5.399
+  },
+  {
+    "text": "Ni",
+    "type": "word",
+    "start": 5.677,
+    "end": 5.817
+  },
+  {
+    "text": "por",
+    "type": "word",
+    "start": 5.863,
+    "end": 5.968
+  },
+  {
+    "text": "fuerza",
+    "type": "word",
+    "start": 6.026,
+    "end": 6.269
+  },
+  {
+    "text": "mayor",
+    "type": "word",
+    "start": 6.316,
+    "end": 6.699
+  },
+  {
+    "text": "ni",
+    "type": "word",
+    "start": 6.908,
+    "end": 7.024
+  },
+  {
+    "text": "por",
+    "type": "word",
+    "start": 7.07,
+    "end": 7.187
+  },
+  {
+    "text": "causas",
+    "type": "word",
+    "start": 7.256,
+    "end": 7.546
+  },
+  {
+    "text": "empresariales.",
+    "type": "word",
+    "start": 7.593,
+    "end": 8.487
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 8.87,
+    "end": 9.021
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 9.079,
+    "end": 9.16
+  },
+  {
+    "text": "hace:",
+    "type": "word",
+    "start": 9.218,
+    "end": 9.648
+  },
+  {
+    "text": "despido",
+    "type": "word",
+    "start": 9.822,
+    "end": 10.217
+  },
+  {
+    "text": "nulo",
+    "type": "word",
+    "start": 10.263,
+    "end": 10.577
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 10.902,
+    "end": 10.983
+  },
+  {
+    "text": "devuelve",
+    "type": "word",
+    "start": 11.064,
+    "end": 11.436
+  },
+  {
+    "text": "la",
+    "type": "word",
+    "start": 11.482,
+    "end": 11.529
+  },
+  {
+    "text": "ayuda.",
+    "type": "word",
+    "start": 11.552,
+    "end": 11.993
+  },
+  {
+    "text": "Fuente:",
+    "type": "word",
+    "start": 12.504,
+    "end": 13.142
+  },
+  {
+    "text": "Real",
+    "type": "word",
+    "start": 13.468,
+    "end": 13.7
+  },
+  {
+    "text": "Decreto-ley",
+    "type": "word",
+    "start": 13.769,
+    "end": 14.408
+  },
+  {
+    "text": "cuarenta",
+    "type": "word",
+    "start": 14.536,
+    "end": 14.931
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 14.954,
+    "end": 14.977
+  },
+  {
+    "text": "nueve,",
+    "type": "word",
+    "start": 15.012,
+    "end": 15.43
+  },
+  {
+    "text": "pendiente",
+    "type": "word",
+    "start": 15.708,
+    "end": 16.173
+  },
+  {
+    "text": "de",
+    "type": "word",
+    "start": 16.208,
+    "end": 16.266
+  },
+  {
+    "text": "convalidar.",
+    "type": "word",
+    "start": 16.312,
+    "end": 16.974
+  },
+  {
+    "text": "Asesoría:",
+    "type": "word",
+    "start": 17.357,
+    "end": 18.054
+  },
+  {
+    "text": "revisa",
+    "type": "word",
+    "start": 18.228,
+    "end": 18.483
+  },
+  {
+    "text": "transporte",
+    "type": "word",
+    "start": 18.518,
+    "end": 19.133
+  },
+  {
+    "text": "y",
+    "type": "word",
+    "start": 19.203,
+    "end": 19.261
+  },
+  {
+    "text": "campo.",
+    "type": "word",
+    "start": 19.342,
+    "end": 19.83
+  },
+  {
+    "text": "Si",
+    "type": "word",
+    "start": 20.155,
+    "end": 20.306
+  },
+  {
+    "text": "eres",
+    "type": "word",
+    "start": 20.341,
+    "end": 20.48
+  },
+  {
+    "text": "asesoría,",
+    "type": "word",
+    "start": 20.527,
+    "end": 21.142
+  },
+  {
+    "text": "sigue",
+    "type": "word",
+    "start": 21.212,
+    "end": 21.467
+  },
+  {
+    "text": "a",
+    "type": "word",
+    "start": 21.513,
+    "end": 21.537
+  },
+  {
+    "text": "Laboralfai:",
+    "type": "word",
+    "start": 21.583,
+    "end": 22.314
+  },
+  {
+    "text": "te",
+    "type": "word",
+    "start": 22.523,
+    "end": 22.605
+  },
+  {
+    "text": "lo",
+    "type": "word",
+    "start": 22.651,
+    "end": 22.721
+  },
+  {
+    "text": "contamos",
+    "type": "word",
+    "start": 22.756,
+    "end": 23.15
+  },
+  {
+    "text": "antes",
+    "type": "word",
+    "start": 23.208,
+    "end": 23.441
+  },
+  {
+    "text": "que",
+    "type": "word",
+    "start": 23.499,
+    "end": 23.58
+  },
+  {
+    "text": "nadie.",
+    "type": "word",
+    "start": 23.615,
+    "end": 24.474
+  }
+]
